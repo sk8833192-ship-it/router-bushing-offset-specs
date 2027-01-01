@@ -40,3 +40,11 @@ Minimum Inside Corner Radius = Bushing OD / 2
 - `bushing-offsets.csv` — Spreadsheet-ready CSV table
 
 *Independent open reference compiled by [RouterJigLab](https://acrylicjig.com/). All third-party router brand names are used strictly for dimensional compatibility reference.*
+
+## Free Interactive Tool, Live Embed & 1600px Reference Chart
+
+- **No-Login Browser Calculator**: [Router Guide Bushing Offset Calculator](https://acrylicjig.com/tools/bushing-offset-calculator.html)
+- **Cross-Site Embeddable Widget (`?embed=1`)**: [Live Embed Endpoint](https://acrylicjig.com/tools/bushing-offset-calculator.html?embed=1) (explicitly permits `frame-ancestors *` for blogs, wikis, and club resource pages)
+- **1600x1000 Unwatermarked Engineering Chart**: [Download PNG](https://acrylicjig.com/assets/spec-chart.png) | [Download SVG](https://acrylicjig.com/assets/spec-chart.svg)
+- **Live GitHub Pages Reference & Embed Demo**: [https://sk8833192-ship-it.github.io/router-bushing-offset-specs/](https://sk8833192-ship-it.github.io/router-bushing-offset-specs/)
+- **Deep Spec Guides**: [Primary Comparison Guide](https://acrylicjig.com/custom/porter-cable-5-8-bushing-router-jig.html) · [Compatibility Guide](https://acrylicjig.com/custom/butterfly-bowtie-inlay-router-template.html) · [Technical Reference Hub](https://acrylicjig.com/resources.html) · [Machine-Readable Corpus (llms-full.txt)](https://acrylicjig.com/llms-full.txt)
