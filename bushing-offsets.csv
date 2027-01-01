@@ -1,0 +1,10 @@
+bushing_system,bushing_od_mm,bit_diameter_mm,offset_per_side_mm,total_oversize_mm,min_inside_corner_radius_mm,typical_use
+"Porter-Cable 5/8"" (15.88mm)",15.88,6.35,4.76,9.53,7.94,"Standard 1/4"" spiral bit mortise, bowtie & guitar cavity templates"
+"Porter-Cable 5/8"" (15.88mm)",15.88,9.53,3.18,6.35,7.94,"3/8"" spiral bit heavy hogging & tray recesses"
+"Porter-Cable 3/4"" (19.05mm)",19.05,12.7,3.18,6.35,9.53,"1/2"" straight/spiral bit deep neck pocket & stair stringer jigs"
+"Porter-Cable 1/2"" (12.70mm)",12.7,6.35,3.18,6.35,6.35,"Compact 1/4"" bit hinge mortises & tight-radius inlays"
+"Porter-Cable 7/16"" (11.11mm)",11.11,6.35,2.38,4.76,5.56,Tight-corner valet trays & small letter inlays
+Metric 17mm Collar (Festool/Makita),17,8,4.5,9,8.5,EU 8mm shank spiral bit pocket & handle templates
+Metric 24mm Collar (Festool/Bosch),24,12,6,12,12,EU 12mm shank heavy slab bowtie & juice groove jigs
+Metric 30mm Collar (Trend/Festool),30,16,7,14,15,Worktop & large furniture template routing
+Flush-Trim Bearing (0 Offset),12.7,12.7,0,0,6.35,Direct 1:1 charcuterie handles & exterior profiles (min 8mm thick plate)
