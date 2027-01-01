@@ -2,6 +2,8 @@
 
 Open engineering dataset (JSON + CSV) for calculating exact woodworking & luthier router template dimensions, guide-bushing offsets, and minimum inside corner radii.
 
+- **Free Router Guide Bushing Offset Calculator (No Login · Embeddable)**: [acrylicjig.com/tools/bushing-offset-calculator](https://acrylicjig.com/tools/bushing-offset-calculator) (supports `?embed=1` iframe embedding)
+- **1600px Engineering Reference Chart (PNG)**: [acrylicjig.com/assets/spec-chart.png](https://acrylicjig.com/assets/spec-chart.png)
 - **Interactive No-Login Calculator & 2.5D Preview**: [RouterJigLab Studio](https://acrylicjig.com/#studio)
 - **Full Technical & Sizing Guides**: [acrylicjig.com/resources.html](https://acrylicjig.com/resources.html)
 - **Machine-Readable Full Spec Corpus**: [acrylicjig.com/llms-full.txt](https://acrylicjig.com/llms-full.txt)
