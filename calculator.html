@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Router Guide Bushing Offset Calculator — Open-Source Woodworking Utility</title>
+  <meta name="description" content="Free, ad-free, MIT open-source calculator for router guide bushing offsets, inside corner radii, and inlay template compensation (imperial & metric)." />
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --accent:#0f4c81; --ok:#047857; --warn:#b45309; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    header { background:#fff; border-bottom:1px solid var(--line); padding:16px 20px; }
+    .wrap { max-width:980px; margin:0 auto; padding:0 16px; }
+    .top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .brand { font-weight:700; font-size:17px; color:var(--accent); text-decoration:none; }
+    .badge { display:inline-block; font-size:12px; padding:2px 8px; border-radius:999px; background:#eff6ff; color:var(--accent); border:1px solid #bfdbfe; font-weight:600; }
+    .links { display:flex; gap:14px; font-size:13px; }
+    .links a { color:var(--muted); text-decoration:none; font-weight:500; }
+    .links a:hover { color:var(--accent); }
+    main { padding:24px 0 56px; }
+    h1 { margin:0 0 6px; font-size:26px; letter-spacing:-0.02em; }
+    .sub { margin:0 0 22px; color:var(--muted); font-size:15px; }
+    .grid { display:grid; grid-template-columns:1.1fr 0.9fr; gap:20px; align-items:start; }
+    @media (max-width:780px) { .grid { grid-template-columns:1fr; } }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; box-shadow:0 1px 2px rgba(15,23,42,.04); }
+    label { display:block; font-size:13px; font-weight:600; margin:12px 0 5px; color:#334155; }
+    select, input { width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:14px; background:#fff; color:var(--ink); }
+    .row2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .kpis { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
+    .kpi { background:#f8fafc; border:1px solid var(--line); border-radius:10px; padding:12px; }
+    .kpi .k { font-size:12px; color:var(--muted); }
+    .kpi .v { font-size:20px; font-weight:700; color:var(--accent); margin-top:2px; }
+    .kpi .s { font-size:12px; color:var(--muted); }
+    .note { padding:11px 13px; border-radius:8px; font-size:13px; margin-top:12px; border:1px solid #bbf7d0; background:#f0fdf4; color:#14532d; }
+    .note.warn { border-color:#fde68a; background:#fffbeb; color:#92400e; }
+    .svgbox { background:#f8fafc; border:1px solid var(--line); border-radius:10px; padding:12px; margin-top:14px; text-align:center; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    button { cursor:pointer; padding:9px 14px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:#fff; font-size:13px; font-weight:600; }
+    button.sec { background:#fff; color:var(--accent); }
+    table { width:100%; border-collapse:collapse; font-size:13px; margin-top:14px; }
+    th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; }
+    th { background:#f1f5f9; font-weight:600; }
+    footer { border-top:1px solid var(--line); padding:20px 0; font-size:13px; color:var(--muted); }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div>
+        <a class="brand" href="./calculator.html">Router Guide Bushing Offset Calculator</a>
+        <span class="badge">MIT Open Source · Offline-Capable</span>
+      </div>
+      <nav class="links">
+        <a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs">GitHub Source</a>
+        <a href="./bushing-offsets.json">JSON Dataset</a>
+        <a href="./bushing-offsets.csv">CSV Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Router Guide Bushing &amp; Template Offset Calculator</h1>
+    <p class="sub">Compute exact single-side offset, template oversize/undersize dimensions, and minimum inside corner radius for imperial and metric guide collars. Runs 100% locally in your browser with zero tracking or sign-up.</p>
+
+    <div class="grid">
+      <section class="card">
+        <label for="preset">Quick Collar &amp; Bit Preset</label>
+        <select id="preset"></select>
+
+        <div class="row2">
+          <div>
+            <label for="unit">Input / Output Units</label>
+            <select id="unit">
+              <option value="mm">Millimeters (mm)</option>
+              <option value="in">Inches (in)</option>
+            </select>
+          </div>
+          <div>
+            <label for="mode">Routing Mode</label>
+            <select id="mode">
+              <option value="pocket">Inside Pocket / Mortise (Template Larger)</option>
+              <option value="exterior">Exterior Profile / Plug (Template Smaller)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row2">
+          <div>
+            <label for="bushing">Guide Bushing OD (<span class="u">mm</span>)</label>
+            <input id="bushing" type="number" step="0.01" min="1" value="15.88" />
+          </div>
+          <div>
+            <label for="bit">Router Bit Diameter (<span class="u">mm</span>)</label>
+            <input id="bit" type="number" step="0.01" min="0.5" value="6.35" />
+          </div>
+        </div>
+
+        <div class="row2">
+          <div>
+            <label for="targetW">Finished Cut Width (<span class="u">mm</span>)</label>
+            <input id="targetW" type="number" step="0.1" min="1" value="120" />
+          </div>
+          <div>
+            <label for="targetH">Finished Cut Length (<span class="u">mm</span>)</label>
+            <input id="targetH" type="number" step="0.1" min="1" value="60" />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="copyBtn" type="button">Copy Formula Summary</button>
+          <button id="dlJsonBtn" class="sec" type="button">Download Result JSON</button>
+          <button id="dlCsvBtn" class="sec" type="button">Download Result CSV</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="kpis">
+          <div class="kpi"><div class="k">Single-Side Offset</div><div class="v" id="outOffset">—</div><div class="s" id="outOffsetAlt"></div></div>
+          <div class="kpi"><div class="k">Total Template Delta</div><div class="v" id="outDelta">—</div><div class="s" id="outDeltaAlt"></div></div>
+          <div class="kpi"><div class="k">Required Template Size</div><div class="v" id="outSize">—</div><div class="s" id="outSizeAlt"></div></div>
+          <div class="kpi"><div class="k">Min Inside Corner Radius</div><div class="v" id="outRadius">—</div><div class="s">Smallest uncut bit/collar corner</div></div>
+        </div>
+        <div id="statusNote" class="note"></div>
+        <div class="svgbox">
+          <svg id="diagram" viewBox="0 0 360 170" width="100%" height="170" role="img" aria-label="Guide bushing offset schematic"></svg>
+        </div>
+      </section>
+    </div>
+
+    <section class="card" style="margin-top:20px;">
+      <h2 style="margin:0 0 8px;font-size:17px;">Standard Collar &amp; Bit Reference Table (Loaded from Open Dataset)</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>System</th><th>Bushing OD</th><th>Bit Dia</th><th>Offset / Side</th><th>Total Delta</th><th>Min Radius</th><th>Common Workshop Use</th></tr>
+          </thead>
+          <tbody id="refBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Open-source woodworking math utility licensed under MIT. Source code &amp; open dataset:
+      <a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs">github.com/sk8833192-ship-it/router-bushing-offset-specs</a>.
+      Formula: <code>offset = (bushing_od - bit_diameter) / 2</code>.
+    </div>
+  </footer>
+
+  <script>
+    const PRESETS = [
+      { label: 'Porter-Cable 5/8" (15.88mm) + 1/4" Bit (6.35mm)', od: 15.88, bit: 6.35, use: 'Standard mortises, bowties & cavity pockets' },
+      { label: 'Porter-Cable 5/8" (15.88mm) + 3/8" Bit (9.53mm)', od: 15.88, bit: 9.53, use: 'Heavy hogging & valet tray recesses' },
+      { label: 'Porter-Cable 3/4" (19.05mm) + 1/2" Bit (12.70mm)', od: 19.05, bit: 12.70, use: 'Deep neck pockets & heavy jigs' },
+      { label: 'Porter-Cable 1/2" (12.70mm) + 1/4" Bit (6.35mm)', od: 12.70, bit: 6.35, use: 'Hinge mortises & tight-radius inlays' },
+      { label: 'Porter-Cable 7/16" (11.11mm) + 1/4" Bit (6.35mm)', od: 11.11, bit: 6.35, use: 'Small letter & tight corner inlays' },
+      { label: 'Metric 17mm Collar + 8mm Upcut Bit', od: 17.00, bit: 8.00, use: 'EU 8mm shank pocket & handle templates' },
+      { label: 'Metric 24mm Collar + 12mm Spiral Bit', od: 24.00, bit: 12.00, use: 'EU 12mm slab bowtie & juice groove jigs' },
+      { label: 'Metric 30mm Collar + 16mm Bit', od: 30.00, bit: 16.00, use: 'Worktop & large furniture routing' },
+      { label: 'Flush-Trim Bearing (12.70mm / 0 Offset)', od: 12.70, bit: 12.70, use: 'Direct 1:1 exterior profile routing' }
+    ];
+
+    const $ = (id) => document.getElementById(id);
+    const presetSel = $('preset'), unitSel = $('unit'), modeSel = $('mode');
+    const bushingIn = $('bushing'), bitIn = $('bit'), wIn = $('targetW'), hIn = $('targetH');
+    let currentUnit = 'mm';
+
+    PRESETS.forEach((p, idx) => {
+      const opt = document.createElement('option');
+      opt.value = idx; opt.textContent = p.label;
+      presetSel.appendChild(opt);
+      const off = (p.od - p.bit) / 2;
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${p.label.split(' + ')[0]}</td><td>${p.od.toFixed(2)} mm</td><td>${p.bit.toFixed(2)} mm</td><td>+${off.toFixed(2)} mm</td><td>${(off*2).toFixed(2)} mm</td><td>${(p.od/2).toFixed(2)} mm</td><td>${p.use}</td>`;
+      $('refBody').appendChild(tr);
+    });
+
+    function toMm(val, u) { return u === 'in' ? val * 25.4 : val; }
+    function fromMm(mm, u) { return u === 'in' ? mm / 25.4 : mm; }
+    function fmt(mm, u) { return u === 'in' ? `${(mm/25.4).toFixed(4)} in` : `${mm.toFixed(2)} mm`; }
+
+    function calc() {
+      const u = unitSel.value;
+      const odMm = toMm(parseFloat(bushingIn.value) || 0, u);
+      const bitMm = toMm(parseFloat(bitIn.value) || 0, u);
+      const wMm = toMm(parseFloat(wIn.value) || 0, u);
+      const hMm = toMm(parseFloat(hIn.value) || 0, u);
+      const mode = modeSel.value;
+
+      const offsetMm = (odMm - bitMm) / 2;
+      const deltaMm = offsetMm * 2;
+      const sign = mode === 'pocket' ? 1 : -1;
+      const tplW = wMm + sign * deltaMm;
+      const tplH = hMm + sign * deltaMm;
+      const minRadiusMm = mode === 'pocket' ? Math.max(bitMm / 2, odMm / 2 - offsetMm) : odMm / 2;
+      const templateCornerR = odMm / 2;
+
+      $('outOffset').textContent = (offsetMm >= 0 ? '+' : '') + fmt(offsetMm, u);
+      $('outOffsetAlt').textContent = u === 'mm' ? `${(offsetMm/25.4).toFixed(4)} in` : `${offsetMm.toFixed(2)} mm`;
+      $('outDelta').textContent = (sign * deltaMm >= 0 ? '+' : '') + fmt(sign * deltaMm, u);
+      $('outDeltaAlt').textContent = mode === 'pocket' ? 'Add to finished pocket size' : 'Subtract from finished plug size';
+      $('outSize').textContent = `${fromMm(tplW, u).toFixed(u==='in'?3:2)} × ${fromMm(tplH, u).toFixed(u==='in'?3:2)} ${u}`;
+      $('outSizeAlt').textContent = u === 'mm' ? `${(tplW/25.4).toFixed(3)} × ${(tplH/25.4).toFixed(3)} in` : `${tplW.toFixed(1)} × ${tplH.toFixed(1)} mm`;
+      $('outRadius').textContent = fmt(bitMm / 2, u);
+
+      const note = $('statusNote');
+      if (odMm < bitMm) {
+        note.className = 'note warn';
+        note.textContent = 'Invalid geometry: router bit diameter is larger than the guide bushing OD. Choose a larger collar or smaller bit.';
+      } else if (tplW <= 0 || tplH <= 0) {
+        note.className = 'note warn';
+        note.textContent = 'Template dimension collapsed to zero or negative for this exterior profile. Use a smaller offset or flush-trim bearing.';
+      } else {
+        note.className = 'note';
+        note.textContent = `Valid geometry: collar radius ${fmt(templateCornerR, u)} clears template corners; finished piece corner radius is ${fmt(bitMm/2, u)}. Use >= 8mm cast acrylic or rigid MDF template stock so the bushing wall does not ride under the edge.`;
+      }
+
+      const scale = 2.6;
+      const bR = Math.min(46, Math.max(12, odMm * scale / 2));
+      const cR = Math.min(bR, Math.max(5, bitMm * scale / 2));
+      $('diagram').innerHTML = `
+        <rect x="24" y="18" width="312" height="134" rx="14" fill="#ffffff" stroke="#0f4c81" stroke-width="2" stroke-dasharray="6 4"/>
+        <rect x="54" y="42" width="252" height="86" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+        <circle cx="${54 + bR - (bR - cR)}" cy="85" r="${bR}" fill="rgba(15,76,129,0.14)" stroke="#0f4c81" stroke-width="2"/>
+        <circle cx="${54 + bR - (bR - cR)}" cy="85" r="${cR}" fill="#f59e0b" stroke="#92400e" stroke-width="1.5"/>
+        <text x="180" y="34" text-anchor="middle" font-size="11" fill="#0f4c81" font-weight="600">Template Opening: ${fromMm(tplW, u).toFixed(u==='in'?3:1)} × ${fromMm(tplH, u).toFixed(u==='in'?3:1)} ${u}</text>
+        <text x="180" y="89" text-anchor="middle" font-size="11" fill="#1e3a8a" font-weight="600">Finished Cut: ${fromMm(wMm, u).toFixed(u==='in'?3:1)} × ${fromMm(hMm, u).toFixed(u==='in'?3:1)} ${u}</text>
+        <text x="180" y="146" text-anchor="middle" font-size="11" fill="#475569">Offset/side: ${fmt(offsetMm, u)} · Bushing OD: ${fmt(odMm, u)} · Bit: ${fmt(bitMm, u)}</text>
+      `;
+
+      return { mode, unit: u, bushing_od_mm: +odMm.toFixed(3), bit_diameter_mm: +bitMm.toFixed(3), offset_per_side_mm: +offsetMm.toFixed(3), total_delta_mm: +(sign*deltaMm).toFixed(3), target_width_mm: +wMm.toFixed(2), target_length_mm: +hMm.toFixed(2), template_width_mm: +tplW.toFixed(2), template_length_mm: +tplH.toFixed(2), min_cut_corner_radius_mm: +(bitMm/2).toFixed(3) };
+    }
+
+    presetSel.addEventListener('change', () => {
+      const p = PRESETS[+presetSel.value];
+      const u = unitSel.value;
+      bushingIn.value = fromMm(p.od, u).toFixed(u === 'in' ? 4 : 2);
+      bitIn.value = fromMm(p.bit, u).toFixed(u === 'in' ? 4 : 2);
+      calc();
+    });
+
+    unitSel.addEventListener('change', () => {
+      const next = unitSel.value;
+      if (next === currentUnit) return;
+      [bushingIn, bitIn, wIn, hIn].forEach((el) => {
+        const mm = toMm(parseFloat(el.value) || 0, currentUnit);
+        el.value = fromMm(mm, next).toFixed(next === 'in' ? 4 : 2);
+      });
+      document.querySelectorAll('.u').forEach((s) => s.textContent = next);
+      currentUnit = next;
+      calc();
+    });
+
+    [modeSel, bushingIn, bitIn, wIn, hIn].forEach((el) => el.addEventListener('input', calc));
+
+    $('copyBtn').addEventListener('click', () => {
+      const r = calc();
+      const txt = `Bushing OD: ${r.bushing_od_mm}mm | Bit: ${r.bit_diameter_mm}mm | Offset/side: ${r.offset_per_side_mm}mm | Template (${r.mode}): ${r.template_width_mm} x ${r.template_length_mm}mm`;
+      navigator.clipboard?.writeText(txt);
+      $('copyBtn').textContent = 'Copied!';
+      setTimeout(() => $('copyBtn').textContent = 'Copy Formula Summary', 1400);
+    });
+
+    function dl(name, mime, content) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([content], { type: mime }));
+      a.download = name; a.click();
+    }
+    $('dlJsonBtn').addEventListener('click', () => dl('router-bushing-offset-result.json', 'application/json', JSON.stringify(calc(), null, 2)));
+    $('dlCsvBtn').addEventListener('click', () => {
+      const r = calc();
+      dl('router-bushing-offset-result.csv', 'text/csv', Object.keys(r).join(',') + '\n' + Object.values(r).join(',') + '\n');
+    });
+
+    calc();
+  </script>
+</body>
+</html>
