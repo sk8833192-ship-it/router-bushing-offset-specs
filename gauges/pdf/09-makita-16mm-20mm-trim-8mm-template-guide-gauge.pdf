@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3533 >>
+stream
+0.06 0.14 0.28 rg
+BT /F2 12.5 Tf 38.0 797.89 Td (Makita 16.0mm \(344364-5\) & 20.0mm Template Guide 8mm Block) Tj ET
+0.32 0.37 0.44 rg
+BT /F1 8.8 Tf 38.0 782.89 Td (RouterJigLab 1:1 Precision Gauge | https://acrylicjig.com/tools/bushing-offset-calculator.html) Tj ET
+0.12 0.12 0.12 RG 0.8 w 38.0 774.89 m 557.28 774.89 l S
+0.15 0.18 0.22 rg BT /F1 8.8 Tf 38.0 758.89 Td (Bore A: 16.0 mm OD | Bore B: 20.0 mm OD | Wall Thickness: 8.0 mm) Tj ET
+0.15 0.18 0.22 rg BT /F1 8.8 Tf 38.0 745.89 Td (Center Spacing: 42.0 mm | Footprint: 78.0 x 36.0 mm \(Bridge strictly clear of bores\)) Tj ET
+0.15 0.18 0.22 rg BT /F1 8.8 Tf 38.0 732.89 Td (Verify metric copying sleeve fit & vertical protrusion before cutting 8mm/10mm cell-cast PMMA.) Tj ET
+0.06 0.30 0.51 RG 1.00 w 289.14 410.94 m 289.14 439.12 266.29 461.97 238.11 461.97 c 209.93 461.97 187.09 439.12 187.09 410.94 c 187.09 382.77 209.93 359.92 238.11 359.92 c 266.29 359.92 289.14 382.77 289.14 410.94 c S
+0.80 0.15 0.15 RG 1.00 w 260.79 410.94 m 260.79 423.47 250.64 433.62 238.11 433.62 c 225.59 433.62 215.44 423.47 215.44 410.94 c 215.44 398.42 225.59 388.27 238.11 388.27 c 250.64 388.27 260.79 398.42 260.79 410.94 c S
+0.06 0.30 0.51 RG 1.00 w 408.19 410.94 m 408.19 439.12 385.35 461.97 357.17 461.97 c 328.99 461.97 306.14 439.12 306.14 410.94 c 306.14 382.77 328.99 359.92 357.17 359.92 c 385.35 359.92 408.19 382.77 408.19 410.94 c S
+0.80 0.15 0.15 RG 1.00 w 385.51 410.94 m 385.51 426.60 372.82 439.29 357.17 439.29 c 341.51 439.29 328.82 426.60 328.82 410.94 c 328.82 395.29 341.51 382.60 357.17 382.60 c 372.82 382.60 385.51 395.29 385.51 410.94 c S
+0.45 0.50 0.58 RG 0.45 w [3 2] 0 d 79.54 410.94 m 515.74 410.94 l S [] 0 d
+0.45 0.50 0.58 RG 0.45 w [3 2] 0 d 297.64 246.54 m 297.64 575.35 l S [] 0 d
+0.05 0.05 0.05 RG 1.1 w 38.00 66.00 283.46 14 re S
+0.05 0.05 0.05 RG 0.75 w 38.00 66.00 m 38.00 80.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 34.50 56.00 Td (0) Tj ET
+0.05 0.05 0.05 RG 0.75 w 66.35 66.00 m 66.35 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 62.85 56.00 Td (10) Tj ET
+0.05 0.05 0.05 RG 0.75 w 94.69 66.00 m 94.69 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 91.19 56.00 Td (20) Tj ET
+0.05 0.05 0.05 RG 0.75 w 123.04 66.00 m 123.04 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 119.54 56.00 Td (30) Tj ET
+0.05 0.05 0.05 RG 0.75 w 151.39 66.00 m 151.39 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 147.89 56.00 Td (40) Tj ET
+0.05 0.05 0.05 RG 0.75 w 179.73 66.00 m 179.73 80.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 176.23 56.00 Td (50) Tj ET
+0.05 0.05 0.05 RG 0.75 w 208.08 66.00 m 208.08 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 204.58 56.00 Td (60) Tj ET
+0.05 0.05 0.05 RG 0.75 w 236.43 66.00 m 236.43 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 232.93 56.00 Td (70) Tj ET
+0.05 0.05 0.05 RG 0.75 w 264.77 66.00 m 264.77 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 261.27 56.00 Td (80) Tj ET
+0.05 0.05 0.05 RG 0.75 w 293.12 66.00 m 293.12 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 289.62 56.00 Td (90) Tj ET
+0.05 0.05 0.05 RG 0.75 w 321.46 66.00 m 321.46 80.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 317.96 56.00 Td (100mm) Tj ET
+0.1 0.1 0.1 rg BT /F2 8.2 Tf 38.0 85.00 Td (1:1 SCALE CHECK: Measure box = EXACTLY 100.0 mm / 3.937 in. Print at 100% Actual Size.) Tj ET
+0.35 0.40 0.48 rg BT /F1 6.5 Tf 38.0 38 Td (Independent workshop gauge \(not affiliated with or endorsed by Porter-Cable, Festool, Makita, Bosch, Trend, Blum, or guitar brands\).) Tj ET
+0.35 0.40 0.48 rg BT /F1 7.5 Tf 38.0 26 Td (RouterJigLab Open Engineering Suite | https://acrylicjig.com/tools/bushing-offset-calculator.html | CC-BY-4.0) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3987
+%%EOF

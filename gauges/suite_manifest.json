@@ -1,0 +1,1412 @@
+{
+  "store": "routerjiglab",
+  "domain": "acrylicjig.com",
+  "license": "CC-BY-4.0",
+  "disclaimer": "Independent workshop gauge (not affiliated with or endorsed by Porter-Cable, Festool, Makita, Bosch, Trend, Blum, or guitar brands).",
+  "total_sets": 42,
+  "total_files_generated": 126,
+  "all_passed_0_05mm_tolerance": true,
+  "max_measured_axis_error_mm": 0.0,
+  "categories": {
+    "guide_bushing_gauges": 12,
+    "bowtie_inlay_templates": 8,
+    "luthier_guitar_templates": 10,
+    "charcuterie_and_tray_jigs": 6,
+    "calibration_and_joinery_gauges": 6
+  },
+  "distribution_platforms": [
+    {
+      "platform": "Printables.com",
+      "dr": 82,
+      "format": "STL + PDF + Print Instructions",
+      "backlink_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html"
+    },
+    {
+      "platform": "MakerWorld.com",
+      "dr": 78,
+      "format": "STL (0.2mm PLA profile) + BOM Notes",
+      "backlink_url": "https://acrylicjig.com/tools/printable-template-exporter.html"
+    },
+    {
+      "platform": "Thingiverse.com",
+      "dr": 88,
+      "format": "STL + DXF + Open Spec Links",
+      "backlink_url": "https://acrylicjig.com/specs.json"
+    },
+    {
+      "platform": "GrabCAD.com",
+      "dr": 84,
+      "format": "AutoCAD R12 DXF + STL Engineering Package",
+      "backlink_url": "https://acrylicjig.com/resources.html"
+    }
+  ],
+  "sets": [
+    {
+      "slug": "01-porter-cable-5-8-15-875mm-8mm-bushing-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Porter-Cable 5/8\" (15.875mm) Guide Bushing 8mm Fit Ring",
+      "description": "Offset w/ 1/4 in bit: +4.763mm/side (+9.525mm overall). Verify 6.35mm collar depth clears 8.0mm wall.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=15.875&bit=6.35&tier=single-8mm&addons=centerlines#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/01-porter-cable-5-8-15-875mm-8mm-bushing-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/01-porter-cable-5-8-15-875mm-8mm-bushing-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/01-porter-cable-5-8-15-875mm-8mm-bushing-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        34.0,
+        34.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        34.0,
+        34.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 960,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "router-bushing",
+        "woodworking-jig",
+        "guide-bushing-gauge",
+        "porter-cable",
+        "8mm-acrylic-template"
+      ]
+    },
+    {
+      "slug": "02-porter-cable-1-2-12-700mm-8mm-bushing-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Porter-Cable 1/2\" (12.700mm) Guide Bushing 8mm Fit Ring",
+      "description": "Offset w/ 1/4 in bit: +3.175mm/side (+6.350mm overall). Mid-size brass collar verification.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=12.7&bit=6.35&tier=single-8mm&addons=centerlines#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/02-porter-cable-1-2-12-700mm-8mm-bushing-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/02-porter-cable-1-2-12-700mm-8mm-bushing-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/02-porter-cable-1-2-12-700mm-8mm-bushing-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        30.0,
+        30.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        30.0,
+        30.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 960,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "router-bushing",
+        "woodworking-jig",
+        "guide-bushing-gauge",
+        "porter-cable",
+        "8mm-acrylic-template"
+      ]
+    },
+    {
+      "slug": "03-porter-cable-3-8-9-525mm-8mm-inlay-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Porter-Cable 3/8\" (9.525mm) Brass Inlay Bushing 8mm Fit Ring",
+      "description": "Offset w/ 1/8 in bit: +3.175mm/side. Designed for solid brass bowtie & inlay kits.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=9.525&bit=3.175&tier=single-8mm&addons=centerlines#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/03-porter-cable-3-8-9-525mm-8mm-inlay-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/03-porter-cable-3-8-9-525mm-8mm-inlay-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/03-porter-cable-3-8-9-525mm-8mm-inlay-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        28.0,
+        28.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        28.0,
+        28.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 960,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "router-bushing",
+        "woodworking-jig",
+        "guide-bushing-gauge",
+        "porter-cable",
+        "8mm-acrylic-template"
+      ]
+    },
+    {
+      "slug": "04-porter-cable-3-4-19-050mm-8mm-bushing-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Porter-Cable 3/4\" (19.050mm) Heavy Bushing 8mm Fit Ring",
+      "description": "Offset w/ 1/2 in bit: +3.175mm/side. Required for 1/2 in straight/spiral production bits.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=19.05&bit=12.7&tier=heavy-10mm&addons=centerlines#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/04-porter-cable-3-4-19-050mm-8mm-bushing-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/04-porter-cable-3-4-19-050mm-8mm-bushing-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/04-porter-cable-3-4-19-050mm-8mm-bushing-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        38.0,
+        38.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        38.0,
+        38.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 960,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "router-bushing",
+        "woodworking-jig",
+        "guide-bushing-gauge",
+        "porter-cable",
+        "8mm-acrylic-template"
+      ]
+    },
+    {
+      "slug": "05-porter-cable-7-16-11-113mm-8mm-bushing-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Porter-Cable 7/16\" (11.113mm) Guide Bushing 8mm Fit Ring",
+      "description": "Offset w/ 1/4 in bit: +2.381mm/side. Tight-radius inlay & dovetail fixture checks.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=single-8mm&addons=centerlines&dims=7-16in+11.113mm+Custom+Bushing#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/05-porter-cable-7-16-11-113mm-8mm-bushing-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/05-porter-cable-7-16-11-113mm-8mm-bushing-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/05-porter-cable-7-16-11-113mm-8mm-bushing-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        30.0,
+        30.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        30.0,
+        30.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 960,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "router-bushing",
+        "woodworking-jig",
+        "guide-bushing-gauge",
+        "porter-cable",
+        "8mm-acrylic-template"
+      ]
+    },
+    {
+      "slug": "06-porter-cable-5-16-7-938mm-8mm-inlay-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Porter-Cable 5/16\" (7.938mm) Detail Inlay Bushing 8mm Ring",
+      "description": "Offset w/ 1/8 in bit: +2.381mm/side. Fine monogram & guitar inlay sleeve test.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=3.175&tier=single-8mm&addons=centerlines&dims=5-16in+7.938mm+Custom+Bushing#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/06-porter-cable-5-16-7-938mm-8mm-inlay-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/06-porter-cable-5-16-7-938mm-8mm-inlay-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/06-porter-cable-5-16-7-938mm-8mm-inlay-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        26.0,
+        26.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        26.0,
+        26.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 960,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "router-bushing",
+        "woodworking-jig",
+        "guide-bushing-gauge",
+        "porter-cable",
+        "8mm-acrylic-template"
+      ]
+    },
+    {
+      "slug": "07-festool-17mm-24mm-dual-8mm-copyring-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Festool 17.0mm & 24.0mm Copying Ring 8mm Fit Block",
+      "description": "Dual metric copying ring gauge (17.0mm & 24.0mm OD) at 8.0mm wall height with verified >=3.0mm bridge clearance outside both bores.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=Festool+17mm+24mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/07-festool-17mm-24mm-dual-8mm-copyring-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/07-festool-17mm-24mm-dual-8mm-copyring-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/07-festool-17mm-24mm-dual-8mm-copyring-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        86.0,
+        40.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        86.0,
+        40.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 1932,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "metric-copying-ring",
+        "festool",
+        "makita",
+        "trend",
+        "router-template-gauge"
+      ]
+    },
+    {
+      "slug": "08-festool-30mm-40mm-dual-10mm-copyring-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Festool 30.0mm & 40.0mm Heavy Copying Ring 10mm Block",
+      "description": "Dual metric copying ring gauge (30.0mm & 40.0mm OD) at 10.0mm wall height with verified >=3.0mm bridge clearance outside both bores.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=heavy-10mm&addons=centerlines&dims=Festool+30mm+40mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/08-festool-30mm-40mm-dual-10mm-copyring-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/08-festool-30mm-40mm-dual-10mm-copyring-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/08-festool-30mm-40mm-dual-10mm-copyring-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        120.0,
+        58.0,
+        10.0
+      ],
+      "measured_bbox_mm": [
+        120.0,
+        58.0,
+        10.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 1932,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "metric-copying-ring",
+        "festool",
+        "makita",
+        "trend",
+        "router-template-gauge"
+      ]
+    },
+    {
+      "slug": "09-makita-16mm-20mm-trim-8mm-template-guide-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Makita 16.0mm (344364-5) & 20.0mm Template Guide 8mm Block",
+      "description": "Dual metric copying ring gauge (16.0mm & 20.0mm OD) at 8.0mm wall height with verified >=3.0mm bridge clearance outside both bores.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=single-8mm&addons=centerlines&dims=Makita+16mm+20mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/09-makita-16mm-20mm-trim-8mm-template-guide-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/09-makita-16mm-20mm-trim-8mm-template-guide-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/09-makita-16mm-20mm-trim-8mm-template-guide-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        78.0,
+        36.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        78.0,
+        36.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 1932,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "metric-copying-ring",
+        "festool",
+        "makita",
+        "trend",
+        "router-template-gauge"
+      ]
+    },
+    {
+      "slug": "10-trend-unibase-16mm-30mm-uk-8mm-bush-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Trend UK/EU Unibase 16.0mm & 30.0mm Guide Bush 8mm Block",
+      "description": "Dual metric copying ring gauge (16.0mm & 30.0mm OD) at 8.0mm wall height with verified >=3.0mm bridge clearance outside both bores.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=Trend+16mm+30mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/10-trend-unibase-16mm-30mm-uk-8mm-bush-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/10-trend-unibase-16mm-30mm-uk-8mm-bush-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/10-trend-unibase-16mm-30mm-uk-8mm-bush-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        96.0,
+        46.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        96.0,
+        46.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 1932,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "metric-copying-ring",
+        "festool",
+        "makita",
+        "trend",
+        "router-template-gauge"
+      ]
+    },
+    {
+      "slug": "11-bosch-sds-17mm-24mm-30mm-tri-8mm-sleeve-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "Bosch GOF SDS 17mm / 24mm / 30mm Tri-Sleeve 8mm Gauge",
+      "description": "True 3-bore metric copying sleeve test bar (17.0mm, 24.0mm, and 30.0mm OD bores) at 8.0mm wall height for Bosch GOF SDS routers.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=Bosch+SDS+17+24+30mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/11-bosch-sds-17mm-24mm-30mm-tri-8mm-sleeve-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/11-bosch-sds-17mm-24mm-30mm-tri-8mm-sleeve-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/11-bosch-sds-17mm-24mm-30mm-tri-8mm-sleeve-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        146.0,
+        46.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        146.0,
+        46.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 2904,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bosch-sds",
+        "17mm",
+        "24mm",
+        "30mm",
+        "copying-sleeve-gauge"
+      ]
+    },
+    {
+      "slug": "12-5mm-6mm-8mm-10mm-collar-depth-step-gauge",
+      "category": "guide_bushing_gauges",
+      "title": "5mm / 6mm / 8mm / 10mm Router Collar Depth Step Gauge",
+      "description": "Single watertight 4-step height gauge (5/6/8/10mm x 100mm) showing why 6.35mm brass collars & 7-9mm metric rings bottom out on 5-6mm acrylic.",
+      "tool_url": "https://acrylicjig.com/tools/corner-radius-checker.html",
+      "studio_url": "https://acrylicjig.com/?bushing=15.875&bit=6.35&tier=pro-3pack&addons=centerlines&dims=8mm+vs+10mm+Depth+Check#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/12-5mm-6mm-8mm-10mm-collar-depth-step-gauge.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/12-5mm-6mm-8mm-10mm-collar-depth-step-gauge.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/12-5mm-6mm-8mm-10mm-collar-depth-step-gauge.pdf"
+      },
+      "expected_bbox_mm": [
+        100.0,
+        30.0,
+        10.0
+      ],
+      "measured_bbox_mm": [
+        100.0,
+        30.0,
+        10.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 48,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "router-template-thickness",
+        "8mm-acrylic",
+        "10mm-acrylic",
+        "collar-protrusion-gauge"
+      ]
+    },
+    {
+      "slug": "13-bowtie-mini-45x22mm-inlay-plug",
+      "category": "bowtie_inlay_templates",
+      "title": "Mini Bowtie Key 45x22mm 1:1 Master Plug (1:7 Taper)",
+      "description": "1:1 structural bowtie key (45x22mm, waist 16mm, 8mm height). Preview slab crack span directly before cutting 8.0mm standard virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=9.525&bit=3.175&tier=pro-3pack&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=Bowtie+45x22mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/13-bowtie-mini-45x22mm-inlay-plug.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/13-bowtie-mini-45x22mm-inlay-plug.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/13-bowtie-mini-45x22mm-inlay-plug.pdf"
+      },
+      "expected_bbox_mm": [
+        45.0,
+        22.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        45.0,
+        22.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "14-bowtie-small-65x32mm-inlay-plug",
+      "category": "bowtie_inlay_templates",
+      "title": "Small Bowtie Key 65x32mm 1:1 Master Plug (1:7 Taper)",
+      "description": "1:1 structural bowtie key (65x32mm, waist 23mm, 8mm height). Preview slab crack span directly before cutting 8.0mm standard virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=9.525&bit=3.175&tier=pro-3pack&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=Bowtie+65x32mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/14-bowtie-small-65x32mm-inlay-plug.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/14-bowtie-small-65x32mm-inlay-plug.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/14-bowtie-small-65x32mm-inlay-plug.pdf"
+      },
+      "expected_bbox_mm": [
+        65.0,
+        32.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        65.0,
+        32.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "15-bowtie-medium-85x42mm-inlay-plug",
+      "category": "bowtie_inlay_templates",
+      "title": "Medium Slab Bowtie Key 85x42mm 1:1 Plug (1:7 Taper)",
+      "description": "1:1 structural bowtie key (85x42mm, waist 30mm, 8mm height). Preview slab crack span directly before cutting 8.0mm standard virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=9.525&bit=3.175&tier=pro-3pack&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=Bowtie+85x42mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/15-bowtie-medium-85x42mm-inlay-plug.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/15-bowtie-medium-85x42mm-inlay-plug.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/15-bowtie-medium-85x42mm-inlay-plug.pdf"
+      },
+      "expected_bbox_mm": [
+        85.0,
+        42.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        85.0,
+        42.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "16-bowtie-large-115x56mm-inlay-plug",
+      "category": "bowtie_inlay_templates",
+      "title": "Large Walnut Table Bowtie 115x56mm Plug (1:7 Taper)",
+      "description": "1:1 structural bowtie key (115x56mm, waist 40mm, 8mm height). Preview slab crack span directly before cutting 8.0mm standard virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=15.875&bit=6.35&tier=pro-3pack&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=Bowtie+115x56mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/16-bowtie-large-115x56mm-inlay-plug.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/16-bowtie-large-115x56mm-inlay-plug.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/16-bowtie-large-115x56mm-inlay-plug.pdf"
+      },
+      "expected_bbox_mm": [
+        115.0,
+        56.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        115.0,
+        56.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "17-bowtie-xl-slab-150x72mm-10mm-heavy",
+      "category": "bowtie_inlay_templates",
+      "title": "XL Live-Edge Slab Bowtie 150x72mm 10mm Heavy Gauge",
+      "description": "1:1 structural bowtie key (150x72mm, waist 51mm, 10mm height). Preview slab crack span directly before cutting 10.0mm heavy virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=15.875&bit=6.35&tier=heavy-10mm&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=XL+Bowtie+150x72mm+10mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/17-bowtie-xl-slab-150x72mm-10mm-heavy.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/17-bowtie-xl-slab-150x72mm-10mm-heavy.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/17-bowtie-xl-slab-150x72mm-10mm-heavy.pdf"
+      },
+      "expected_bbox_mm": [
+        150.0,
+        72.0,
+        10.0
+      ],
+      "measured_bbox_mm": [
+        150.0,
+        72.0,
+        10.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "18-bowtie-modern-narrow-100x36mm-inlay",
+      "category": "bowtie_inlay_templates",
+      "title": "Modern Slim Architectural Bowtie 100x36mm (1:8 Taper)",
+      "description": "1:1 structural bowtie key (100x36mm, waist 24mm, 8mm height). Preview slab crack span directly before cutting 8.0mm standard virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=9.525&bit=3.175&tier=pro-3pack&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=Slim+Bowtie+100x36mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/18-bowtie-modern-narrow-100x36mm-inlay.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/18-bowtie-modern-narrow-100x36mm-inlay.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/18-bowtie-modern-narrow-100x36mm-inlay.pdf"
+      },
+      "expected_bbox_mm": [
+        100.0,
+        36.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        100.0,
+        36.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "19-bowtie-3-8-inlay-kit-75x38mm-offset",
+      "category": "bowtie_inlay_templates",
+      "title": "3/8\" Brass Inlay Kit Bowtie 75x38mm (+3.18mm Ref)",
+      "description": "1:1 structural bowtie key (75x38mm, waist 27mm, 8mm height). Preview slab crack span directly before cutting 8.0mm standard virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=9.525&bit=3.175&tier=pro-3pack&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=3-8+Inlay+75x38mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/19-bowtie-3-8-inlay-kit-75x38mm-offset.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/19-bowtie-3-8-inlay-kit-75x38mm-offset.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/19-bowtie-3-8-inlay-kit-75x38mm-offset.pdf"
+      },
+      "expected_bbox_mm": [
+        75.0,
+        38.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        75.0,
+        38.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "20-bowtie-5-8-pc-bushing-95x46mm-offset",
+      "category": "bowtie_inlay_templates",
+      "title": "5/8\" Porter-Cable Bushing Bowtie 95x46mm (+4.76mm)",
+      "description": "1:1 structural bowtie key (95x46mm, waist 32mm, 8mm height). Preview slab crack span directly before cutting 8.0mm standard virgin cell-cast PMMA.",
+      "tool_url": "https://acrylicjig.com/tools/bowtie-ratio-generator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=15.875&bit=6.35&tier=pro-3pack&geo=Bowtie+%2F+Butterfly+Key+Set&addons=centerlines,positive-inlay&dims=5-8+Bowtie+95x46mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/20-bowtie-5-8-pc-bushing-95x46mm-offset.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/20-bowtie-5-8-pc-bushing-95x46mm-offset.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/20-bowtie-5-8-pc-bushing-95x46mm-offset.pdf"
+      },
+      "expected_bbox_mm": [
+        95.0,
+        46.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        95.0,
+        46.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "bowtie-inlay",
+        "butterfly-key",
+        "dutchman-inlay",
+        "live-edge-slab",
+        "router-template"
+      ]
+    },
+    {
+      "slug": "21-luthier-s-style-single-coil-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "S-Style Single-Coil Cavity 1:1 8mm Template (85x22mm)",
+      "description": "85.0x22.0mm main cavity + mounting-ear reference marks, 1/4 in pattern bit. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=85.0x22.0mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/21-luthier-s-style-single-coil-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/21-luthier-s-style-single-coil-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/21-luthier-s-style-single-coil-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        140.0,
+        80.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        140.0,
+        80.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "22-luthier-t-style-neck-pickup-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "T-Style Neck Pickup Cavity 1:1 8mm Template (67x17.5mm)",
+      "description": "67.0x17.5mm compact neck opening, underside alignment crosshair. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=67.0x17.5mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/22-luthier-t-style-neck-pickup-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/22-luthier-t-style-neck-pickup-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/22-luthier-t-style-neck-pickup-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        130.0,
+        75.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        130.0,
+        75.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "23-luthier-t-style-bridge-pickup-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "T-Style Bridge Pickup Cavity 1:1 8mm Template (76x42mm)",
+      "description": "76.0x42.0mm bridge route opening, 8mm cast PMMA wall. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=76.0x42.0mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/23-luthier-t-style-bridge-pickup-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/23-luthier-t-style-bridge-pickup-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/23-luthier-t-style-bridge-pickup-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        140.0,
+        100.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        140.0,
+        100.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "24-luthier-paf-humbucker-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "PAF-Style Humbucker Cavity 1:1 8mm Template (71.5x40mm)",
+      "description": "71.5x40.0mm body opening + 86x17mm ear recess reference, R6.35 corners. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=71.5x40.0mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/24-luthier-paf-humbucker-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/24-luthier-paf-humbucker-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/24-luthier-paf-humbucker-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        140.0,
+        100.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        140.0,
+        100.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "25-luthier-p90-soapbar-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "P-90 Style Soapbar Cavity 1:1 8mm Template (86.5x35.5mm)",
+      "description": "86.5x35.5mm tight R6.5mm soapbar corners, anti-parallax centerline. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=86.5x35.5mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/25-luthier-p90-soapbar-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/25-luthier-p90-soapbar-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/25-luthier-p90-soapbar-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        145.0,
+        95.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        145.0,
+        95.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "26-luthier-jm-style-wide-pickup-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "JM-Style Wide Single-Coil Cavity 8mm Template (93x50.5mm)",
+      "description": "93.0x50.5mm wide bobbin route, shallow 17.5mm depth check. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=93.0x50.5mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/26-luthier-jm-style-wide-pickup-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/26-luthier-jm-style-wide-pickup-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/26-luthier-jm-style-wide-pickup-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        155.0,
+        110.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        155.0,
+        110.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "27-luthier-bolt-on-neck-pocket-55-6x76-2-10mm",
+      "category": "luthier_guitar_templates",
+      "title": "Bolt-On Guitar Neck Pocket 10mm Heavy Jig (55.6x76.2mm)",
+      "description": "10.0mm rigid cell-cast PMMA prevents neck-pocket taper error; 55.60mm heel width. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=heavy-10mm&addons=centerlines&dims=55.6x76.2mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/27-luthier-bolt-on-neck-pocket-55-6x76-2-10mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/27-luthier-bolt-on-neck-pocket-55-6x76-2-10mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/27-luthier-bolt-on-neck-pocket-55-6x76-2-10mm.pdf"
+      },
+      "expected_bbox_mm": [
+        150.0,
+        140.0,
+        10.0
+      ],
+      "measured_bbox_mm": [
+        150.0,
+        140.0,
+        10.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "28-luthier-j-bass-pickup-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "J-Bass Style Pickup Cavity 1:1 8mm Template (95.5x19.5mm)",
+      "description": "95.5x19.5mm bridge-position J-Bass style cavity (use 1/4 in / 6.35mm bit). Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=95.5x19.5mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/28-luthier-j-bass-pickup-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/28-luthier-j-bass-pickup-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/28-luthier-j-bass-pickup-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        155.0,
+        80.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        155.0,
+        80.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "29-luthier-p-bass-split-coil-cavity-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "P-Bass Style Split-Coil Cavity 8mm Template (57.5x28.5mm)",
+      "description": "57.5x28.5mm split-coil half opening with underside alignment marks. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=57.5x28.5mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/29-luthier-p-bass-split-coil-cavity-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/29-luthier-p-bass-split-coil-cavity-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/29-luthier-p-bass-split-coil-cavity-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        135.0,
+        90.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        135.0,
+        90.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "30-luthier-control-cavity-and-truss-slot-8mm",
+      "category": "luthier_guitar_templates",
+      "title": "Guitar Rear Control Cavity & 6.35mm Truss Slot 8mm Jig",
+      "description": "115.0x68.0mm rear control cavity + 6.35mm truss-rod alignment reference in DXF/PDF. Nominative compatibility reference for custom guitar builds.",
+      "tool_url": "https://acrylicjig.com/tools/guitar-cavity-aligner.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=115.0x68.0mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/30-luthier-control-cavity-and-truss-slot-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/30-luthier-control-cavity-and-truss-slot-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/30-luthier-control-cavity-and-truss-slot-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        175.0,
+        125.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        175.0,
+        125.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "luthier-template",
+        "guitar-building",
+        "pickup-cavity-jig",
+        "neck-pocket-template",
+        "10mm-cast-acrylic"
+      ]
+    },
+    {
+      "slug": "31-charcuterie-tapered-handle-140x48mm-8mm",
+      "category": "charcuterie_and_tray_jigs",
+      "title": "Charcuterie Tapered Handle 1:1 8mm Template (140x48mm)",
+      "description": "True tapered serving board handle contour (48mm root tapering to 32mm tip) for 1/2 in flush-trim bearing",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=12.7&tier=pro-3pack&addons=centerlines&dims=Handle+140x48mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/31-charcuterie-tapered-handle-140x48mm-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/31-charcuterie-tapered-handle-140x48mm-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/31-charcuterie-tapered-handle-140x48mm-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        140.0,
+        48.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        140.0,
+        48.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 24,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "charcuterie-board-template",
+        "paddle-handle-jig",
+        "woodworking-template"
+      ]
+    },
+    {
+      "slug": "32-charcuterie-paddle-handle-130x55mm-8mm",
+      "category": "charcuterie_and_tray_jigs",
+      "title": "Serving Paddle Handle 1:1 8mm Template (130x55mm + Hole)",
+      "description": "Ergonomic tapered paddle handle contour (55mm root to 38mm tip) with centered 18mm hanging-hole bore reference",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=12.7&tier=pro-3pack&addons=centerlines&dims=Handle+130x55mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/32-charcuterie-paddle-handle-130x55mm-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/32-charcuterie-paddle-handle-130x55mm-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/32-charcuterie-paddle-handle-130x55mm-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        130.0,
+        55.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        130.0,
+        55.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 216,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "charcuterie-board-template",
+        "paddle-handle-jig",
+        "woodworking-template"
+      ]
+    },
+    {
+      "slug": "33-cutting-board-finger-pull-110x26mm-8mm",
+      "category": "charcuterie_and_tray_jigs",
+      "title": "End-Grain Cutting Board Finger-Pull 8mm Jig (110x26mm)",
+      "description": "Under-board finger grip recess sized for 1/2 in core-box or bowl-and-tray bit",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=12.7&tier=pro-3pack&addons=centerlines&dims=110x26mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/33-cutting-board-finger-pull-110x26mm-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/33-cutting-board-finger-pull-110x26mm-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/33-cutting-board-finger-pull-110x26mm-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        160.0,
+        80.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        160.0,
+        80.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "charcuterie-board-template",
+        "valet-tray-jig",
+        "juice-groove-jig",
+        "woodworking-template"
+      ]
+    },
+    {
+      "slug": "34-juice-groove-corner-guide-140x140mm-8mm",
+      "category": "charcuterie_and_tray_jigs",
+      "title": "Cutting Board Juice Groove Guide 8mm Frame (100x100mm)",
+      "description": "Verify core-box bit + 5/8 in guide bushing parallel wall track before routing walnut butcher block",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=12.7&tier=pro-3pack&addons=centerlines&dims=100x100mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/34-juice-groove-corner-guide-140x140mm-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/34-juice-groove-corner-guide-140x140mm-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/34-juice-groove-corner-guide-140x140mm-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        140.0,
+        140.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        140.0,
+        140.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "charcuterie-board-template",
+        "valet-tray-jig",
+        "juice-groove-jig",
+        "woodworking-template"
+      ]
+    },
+    {
+      "slug": "35-edc-valet-tray-pocket-150x95mm-8mm",
+      "category": "charcuterie_and_tray_jigs",
+      "title": "EDC Valet Tray Pocket 8mm Template (150x95mm)",
+      "description": "Rigid 8mm frame eliminates chatter with 3/4 in bowl-and-tray bearing bit",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=12.7&tier=pro-3pack&addons=centerlines&dims=150x95mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/35-edc-valet-tray-pocket-150x95mm-8mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/35-edc-valet-tray-pocket-150x95mm-8mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/35-edc-valet-tray-pocket-150x95mm-8mm.pdf"
+      },
+      "expected_bbox_mm": [
+        186.0,
+        130.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        186.0,
+        130.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "charcuterie-board-template",
+        "valet-tray-jig",
+        "juice-groove-jig",
+        "woodworking-template"
+      ]
+    },
+    {
+      "slug": "36-coaster-circle-pocket-95mm-8mm-jig",
+      "category": "charcuterie_and_tray_jigs",
+      "title": "Drink Coaster 95.0mm Round Recess 8mm Flush-Trim Ring",
+      "description": "Exact 95.0mm circular coaster recess template for flush-trim bowl bit",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=12.7&tier=pro-3pack&geo=Circular+%2F+Oval+Speaker+Ring&addons=centerlines&dims=Coaster+95mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/36-coaster-circle-pocket-95mm-8mm-jig.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/36-coaster-circle-pocket-95mm-8mm-jig.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/36-coaster-circle-pocket-95mm-8mm-jig.pdf"
+      },
+      "expected_bbox_mm": [
+        135.0,
+        135.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        135.0,
+        135.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 960,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "charcuterie-board-template",
+        "valet-tray-jig",
+        "juice-groove-jig",
+        "woodworking-template"
+      ]
+    },
+    {
+      "slug": "37-inside-corner-radius-checker-r3-18-to-r12-7mm",
+      "category": "calibration_and_joinery_gauges",
+      "title": "Inside Corner Radius Checker (R3.18 to R12.70mm, 6 Steps)",
+      "description": "150x40x8mm gauge with all 6 raised check rings (R3.18, R4.76, R6.35, R7.94, R9.53, R12.70mm) matching bit & 5/8 in bushing corner radii identically in STL, DXF & PDF.",
+      "tool_url": "https://acrylicjig.com/tools/corner-radius-checker.html",
+      "studio_url": "https://acrylicjig.com/?bushing=15.875&bit=6.35&tier=single-8mm&addons=centerlines&dims=Corner+R3.18-R12.7mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/37-inside-corner-radius-checker-r3-18-to-r12-7mm.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/37-inside-corner-radius-checker-r3-18-to-r12-7mm.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/37-inside-corner-radius-checker-r3-18-to-r12-7mm.pdf"
+      },
+      "expected_bbox_mm": [
+        150.0,
+        40.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        150.0,
+        40.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 3084,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "corner-radius-gauge",
+        "router-bit-radius",
+        "bushing-offset",
+        "woodworking-calibration"
+      ]
+    },
+    {
+      "slug": "38-outside-corner-fillet-r10-to-r30mm-8mm-block",
+      "category": "calibration_and_joinery_gauges",
+      "title": "Outside Corner Fillet Jig (R10 / R15 / R20 / R25 / R30mm, 8mm)",
+      "description": "Solid 110x110x8mm FDM-printable corner fillet reference plate with 4 curved outer corners (R10, R15, R20, R30mm) plus fused R25mm center ring across STL, DXF & PDF.",
+      "tool_url": "https://acrylicjig.com/tools/corner-radius-checker.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=12.7&tier=pro-3pack&addons=centerlines&dims=Corner+R10-R30mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/38-outside-corner-fillet-r10-to-r30mm-8mm-block.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/38-outside-corner-fillet-r10-to-r30mm-8mm-block.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/38-outside-corner-fillet-r10-to-r30mm-8mm-block.pdf"
+      },
+      "expected_bbox_mm": [
+        110.0,
+        110.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        110.0,
+        110.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 760,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "corner-radius-jig",
+        "fillet-template",
+        "flush-trim-router-jig"
+      ]
+    },
+    {
+      "slug": "39-cabinet-35mm-euro-cup-hinge-8mm-centerline-jig",
+      "category": "calibration_and_joinery_gauges",
+      "title": "35mm Euro Cup Hinge 8mm Alignment Jig (45mm & 48mm)",
+      "description": "Exact 35.00mm cup bore alignment ring (76.0mm OD, 8.0mm wall) with both 45.0mm x 9.5mm and 48.0mm x 6.0mm screw pilot patterns in STL, DXF & PDF (Blum/Hettich/Salice compatible).",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=35mm+Euro+Hinge+45-48mm#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/39-cabinet-35mm-euro-cup-hinge-8mm-centerline-jig.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/39-cabinet-35mm-euro-cup-hinge-8mm-centerline-jig.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/39-cabinet-35mm-euro-cup-hinge-8mm-centerline-jig.pdf"
+      },
+      "expected_bbox_mm": [
+        76.0,
+        76.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        76.0,
+        76.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 1072,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "35mm-hinge-jig",
+        "cabinet-hardware-template",
+        "euro-hinge-router-jig"
+      ]
+    },
+    {
+      "slug": "40-door-butt-hinge-mortise-89x25-4mm-8mm-template",
+      "category": "calibration_and_joinery_gauges",
+      "title": "3.5\" Door Butt Hinge Mortise 8mm Template (89x25.4mm)",
+      "description": "Watertight 89.0x25.4mm (3.50 x 1.00 in) hinge mortise window in 8.0mm plate. Use 1/2 in top-bearing hinge bit (0mm offset) or 3/4 in (19.05mm) bushing (+3.18mm/side, 1.98mm safe bore clearance).",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=19.05&bit=12.7&tier=single-8mm&addons=centerlines&dims=Hinge+89x25.4mm+3-4in#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/40-door-butt-hinge-mortise-89x25-4mm-8mm-template.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/40-door-butt-hinge-mortise-89x25-4mm-8mm-template.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/40-door-butt-hinge-mortise-89x25-4mm-8mm-template.pdf"
+      },
+      "expected_bbox_mm": [
+        139.0,
+        75.4,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        139.0,
+        75.4,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "hinge-mortise-jig",
+        "door-hinge-router-template",
+        "carpentry-jig"
+      ]
+    },
+    {
+      "slug": "41-floating-tenon-mortise-50x10mm-8mm-template",
+      "category": "calibration_and_joinery_gauges",
+      "title": "Floating Tenon Mortise 50x10mm 8mm Template (Metric)",
+      "description": "Watertight 50.0x10.0mm loose-tenon mortise window (110x60x8mm plate) for repeatable chair & table rail joinery.",
+      "tool_url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=pro-3pack&addons=centerlines&dims=Tenon+50x10mm+17mm+Ring#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/41-floating-tenon-mortise-50x10mm-8mm-template.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/41-floating-tenon-mortise-50x10mm-8mm-template.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/41-floating-tenon-mortise-50x10mm-8mm-template.pdf"
+      },
+      "expected_bbox_mm": [
+        110.0,
+        60.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        110.0,
+        60.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 32,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "floating-tenon-jig",
+        "loose-tenon-mortise",
+        "joinery-router-template"
+      ]
+    },
+    {
+      "slug": "42-100mm-caliper-and-bit-diameter-calibration-bar",
+      "category": "calibration_and_joinery_gauges",
+      "title": "100.00mm Caliper & Bit Diameter Calibration Bar (8mm)",
+      "description": "Verify 3D printer XY shrinkage and digital caliper zero against exact 100.00 x 24.00 x 8.00 mm with 5 raised bit-check collars (1/8, 1/4, 8mm, 3/8, 1/2 in).",
+      "tool_url": "https://acrylicjig.com/tools/printable-template-exporter.html",
+      "studio_url": "https://acrylicjig.com/?bushing=0&bit=6.35&tier=single-8mm&addons=centerlines&dims=100x24mm+Calibration+Bar#studio",
+      "files": {
+        "stl": "assets/open-3d-gauges/routerjiglab/stl/42-100mm-caliper-and-bit-diameter-calibration-bar.stl",
+        "dxf": "assets/open-3d-gauges/routerjiglab/dxf/42-100mm-caliper-and-bit-diameter-calibration-bar.dxf",
+        "pdf": "assets/open-3d-gauges/routerjiglab/pdf/42-100mm-caliper-and-bit-diameter-calibration-bar.pdf"
+      },
+      "expected_bbox_mm": [
+        100.0,
+        24.0,
+        8.0
+      ],
+      "measured_bbox_mm": [
+        100.0,
+        24.0,
+        8.0
+      ],
+      "max_axis_error_mm": 0.0,
+      "triangles": 1932,
+      "tolerance_pass_0_05mm": true,
+      "tags": [
+        "3d-printer-calibration",
+        "router-bit-gauge",
+        "100mm-caliper-check",
+        "woodworking-tools"
+      ]
+    }
+  ]
+}

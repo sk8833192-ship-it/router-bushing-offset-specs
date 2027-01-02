@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Router Template Minimum Inside Corner Radius &amp; Bushing Collision Checker (Open MIT Utility)</title>
+  <meta name="description" content="Prevent ruined hardwood slabs by verifying minimum routed corner radius (Bit/2), required template corner radius (Cavity R + Offset), bushing bore clearance, and collar protrusion depth against 8mm and 10mm cell-cast PMMA." />
+  <style>
+    :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--border:#cbd5e1;--brand:#0f4c81;--warn-bg:#fef2f2;--warn-ink:#991b1b;--ok-bg:#ecfdf5;--ok-ink:#065f46}
+    *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    .wrap{max-width:980px;margin:0 auto;padding:20px 16px}.topbar{background:#0f172a;color:#e2e8f0;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    .topbar a{color:#93c5fd;text-decoration:none;font-weight:600}.nav-links{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 20px}
+    .nav-links a{padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600}
+    .nav-links a.active{background:var(--brand);color:#fff;border-color:var(--brand)}.tool-widget-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    @media(max-width:760px){.tool-widget-grid{grid-template-columns:1fr}}.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+    .field{margin-bottom:12px}.field label{display:block;font-size:13px;font-weight:600;margin-bottom:4px;color:#334155}
+    .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff}
+    .field-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.eyebrow{display:inline-block;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);font-weight:700}
+    .ok-box{background:var(--ok-bg);color:var(--ok-ink);border:1px solid #a7f3d0;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .warn-box{background:var(--warn-bg);color:var(--warn-ink);border:1px solid #fecaca;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .tool-kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.tool-kpi{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+    .tool-kpi span{display:block;font-size:11.5px;color:var(--muted)}.tool-kpi strong{font-size:15px;color:var(--ink)}
+    .btn-row{display:flex;gap:8px;flex-wrap:wrap}.btn{display:inline-block;padding:9px 13px;border-radius:8px;border:1px solid var(--border);background:#fff;color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;text-align:center}
+    .btn-ghost:hover{background:#f1f5f9}footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span><strong>Open Woodworking Geometry Toolkit</strong> · MIT License</span><a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs" target="_blank" rel="noopener">GitHub Spec Dataset</a></div>
+  <main class="wrap">
+    <span class="eyebrow">Open MIT Engineering Utility · Zero Login</span>
+    <h1 style="margin:6px 0 8px;">Router Template Minimum Inside Corner Radius &amp; Bushing Collision Checker</h1>
+    <p style="color:var(--muted);font-size:14.5px;">Prevent ruined hardwood slabs by verifying minimum routed corner radius (Bit/2), required template corner radius (Cavity R + Offset), bushing bore clearance, and collar protrusion depth against 8mm and 10mm cell-cast PMMA.</p>
+    
+    <nav class="nav-links" aria-label="Open Woodworking Calculators">
+      <a href="index.html">Suite Home</a>
+      <a href="bushing-offset-calculator.html">Bushing Offset</a>
+      <a href="corner-radius-checker.html" class="active">Corner Radius</a>
+      <a href="bowtie-ratio-generator.html">Bowtie Ratios</a>
+      <a href="guitar-cavity-aligner.html">Guitar Cavities</a>
+      <a href="printable-template-exporter.html">1:1 Print &amp; DXF</a>
+    </nav>
+    
+    <div class="tool-widget-grid">
+      <div class="card">
+        <h2 style="margin-top:0;font-size:20px;">1. Enter Router Collar, Bit &amp; Corner Spec</h2>
+        <div class="field">
+          <label for="cr-bushing">Guide Bushing OD / Inner Bore / Collar Height</label>
+          <select id="cr-bushing">
+            <option value="15.875|13.49|6.35">5/8&quot; (15.875mm OD · 13.49mm ID · 6.35mm H) — Porter-Cable</option>
+            <option value="12.700|10.32|6.35">1/2&quot; (12.700mm OD · 10.32mm ID · 6.35mm H) — Brass Collar</option>
+            <option value="9.525|7.14|5.50">3/8&quot; (9.525mm OD · 7.14mm ID · 5.50mm H) — Inlay Kit</option>
+            <option value="19.050|16.67|6.35">3/4&quot; (19.050mm OD · 16.67mm ID · 6.35mm H) — 1/2&quot; Bit Collar</option>
+            <option value="17.000|14.00|6.00">17.0mm (14.0mm ID · 6.0mm H) — Festool / Bosch SDS</option>
+            <option value="24.000|21.00|6.50">24.0mm (21.0mm ID · 6.5mm H) — Festool / EU Metric</option>
+            <option value="30.000|27.00|7.00">30.0mm (27.0mm ID · 7.0mm H) — Festool / Trend</option>
+            <option value="16.000|13.50|5.80">16.0mm (13.5mm ID · 5.8mm H) — Makita / Trend UK</option>
+            <option value="0|0|0">0mm — Ball-Bearing Flush-Trim Bit (1:1 Direct)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cr-bit">Router Bit Cutting Diameter</label>
+          <select id="cr-bit">
+            <option value="3.175">1/8&quot; (3.175mm)</option>
+            <option value="6.350" selected>1/4&quot; (6.350mm)</option>
+            <option value="6.000">6.0mm Metric Spiral</option>
+            <option value="8.000">8.0mm Metric Spiral</option>
+            <option value="9.525">3/8&quot; (9.525mm)</option>
+            <option value="12.700">1/2&quot; (12.700mm)</option>
+          </select>
+        </div>
+        <div class="field-grid-2">
+          <div class="field">
+            <label for="cr-want-r">Desired Cavity Corner R (mm)</label>
+            <input id="cr-want-r" type="number" min="1" max="50" step="0.5" value="6.0" />
+          </div>
+          <div class="field">
+            <label for="cr-plate-t">Template Plate Thickness (mm)</label>
+            <select id="cr-plate-t">
+              <option value="5">5.0mm Thin Acrylic / MDF</option>
+              <option value="6">6.0mm (1/4&quot;) Stock Extruded</option>
+              <option value="8" selected>8.0mm Virgin Cell-Cast PMMA</option>
+              <option value="10">10.0mm Heavy Luthier Cast PMMA</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="card tool-result-card">
+        <span class="eyebrow">Collision &amp; Corner Safety Verdict</span>
+        <div id="cr-status-box" class="ok-box" style="margin-top:6px;">All 3 physical clearances PASS.</div>
+        <div class="tool-kpi-grid">
+          <div class="tool-kpi"><span>Min Routed Corner</span><strong id="cr-min-cav">R 3.18 mm</strong></div>
+          <div class="tool-kpi"><span>Required Template R</span><strong id="cr-req-tpl">R 10.76 mm</strong></div>
+          <div class="tool-kpi"><span>Bore Radial Clearance</span><strong id="cr-bore-clr">3.57 mm</strong></div>
+          <div class="tool-kpi"><span>Collar Depth Margin</span><strong id="cr-depth-clr">+1.65 mm</strong></div>
+        </div>
+        <svg id="cr-diagram" viewBox="0 0 420 155" role="img" aria-label="Corner radius and bushing collar clearance diagram" style="width:100%;height:auto;margin:12px 0;border:1px solid var(--border);border-radius:8px;background:var(--bg);"></svg>
+        <div class="btn-row" style="margin-bottom:10px;">
+          <button type="button" id="cr-dl-pdf" class="btn btn-ghost" style="flex:1;">Download 1:1 Corner Check PDF</button>
+          <button type="button" id="cr-dl-dxf" class="btn btn-ghost" style="flex:1;">Download Corner Check DXF</button>
+        </div>
+        
+      </div>
+    </div>
+    <footer>MIT Open Source Engineering Utility · Open Dataset: <a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs/blob/main/specs.json" target="_blank" rel="noopener">GitHub CC-BY-4.0 specs.json</a> · Independent woodworking calculator.</footer>
+  </main>
+  <script>
+(function(){
+  try { if (new URLSearchParams(location.search || '').get('embed') === '1') document.body.classList.add('is-embed-mode'); } catch (e) {}
+  
+  
+  function downloadBlob(filename, content, mime){
+    try {
+      var blob = new Blob([content], { type: mime });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 1500);
+    } catch (e) {}
+  }
+  function pdfEsc(s){
+    var clean = String(s || '')
+      .replace(/\u00d7/g, 'x')
+      .replace(/\u00b0/g, ' deg')
+      .replace(/\u00b1/g, '+/-')
+      .replace(/\u00d8|\u2300/g, 'Dia ')
+      .replace(/[\u2013\u2014]/g, '-')
+      .replace(/\u00b7/g, '|')
+      .replace(/\u2192/g, '->')
+      .replace(/[\u201c\u201d]/g, '"')
+      .replace(/[\u2018\u2019]/g, "'");
+    return clean.replace(/[\u0080-\uffff]/g, '').replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
+  }
+  function pdfCircleOp(cx, cy, r){
+    var k = 0.55228475 * r;
+    return (cx + r).toFixed(2) + ' ' + cy.toFixed(2) + ' m ' +
+      (cx + r).toFixed(2) + ' ' + (cy + k).toFixed(2) + ' ' + (cx + k).toFixed(2) + ' ' + (cy + r).toFixed(2) + ' ' + cx.toFixed(2) + ' ' + (cy + r).toFixed(2) + ' c ' +
+      (cx - k).toFixed(2) + ' ' + (cy + r).toFixed(2) + ' ' + (cx - r).toFixed(2) + ' ' + (cy + k).toFixed(2) + ' ' + (cx - r).toFixed(2) + ' ' + cy.toFixed(2) + ' c ' +
+      (cx - r).toFixed(2) + ' ' + (cy - k).toFixed(2) + ' ' + (cx - k).toFixed(2) + ' ' + (cy - r).toFixed(2) + ' ' + cx.toFixed(2) + ' ' + (cy - r).toFixed(2) + ' c ' +
+      (cx + k).toFixed(2) + ' ' + (cy - r).toFixed(2) + ' ' + (cx + r).toFixed(2) + ' ' + (cy - k).toFixed(2) + ' ' + (cx + r).toFixed(2) + ' ' + cy.toFixed(2) + ' c S';
+  }
+  function pdfRoundedRectOp(x, y, w, h, r){
+    var rr = Math.max(0, Math.min(r || 0, w / 2, h / 2));
+    if (rr < 0.25) return x.toFixed(2) + ' ' + y.toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) + ' re S';
+    var k = 0.55228475 * rr;
+    var x0 = x, y0 = y, x1 = x + w, y1 = y + h;
+    return [
+      (x0 + rr).toFixed(2) + ' ' + y0.toFixed(2) + ' m',
+      (x1 - rr).toFixed(2) + ' ' + y0.toFixed(2) + ' l',
+      (x1 - rr + k).toFixed(2) + ' ' + y0.toFixed(2) + ' ' + x1.toFixed(2) + ' ' + (y0 + rr - k).toFixed(2) + ' ' + x1.toFixed(2) + ' ' + (y0 + rr).toFixed(2) + ' c',
+      x1.toFixed(2) + ' ' + (y1 - rr).toFixed(2) + ' l',
+      x1.toFixed(2) + ' ' + (y1 - rr + k).toFixed(2) + ' ' + (x1 - rr + k).toFixed(2) + ' ' + y1.toFixed(2) + ' ' + (x1 - rr).toFixed(2) + ' ' + y1.toFixed(2) + ' c',
+      (x0 + rr).toFixed(2) + ' ' + y1.toFixed(2) + ' l',
+      (x0 + rr - k).toFixed(2) + ' ' + y1.toFixed(2) + ' ' + x0.toFixed(2) + ' ' + (y1 - rr + k).toFixed(2) + ' ' + x0.toFixed(2) + ' ' + (y1 - rr).toFixed(2) + ' c',
+      x0.toFixed(2) + ' ' + (y0 + rr).toFixed(2) + ' l',
+      x0.toFixed(2) + ' ' + (y0 + rr - k).toFixed(2) + ' ' + (x0 + rr - k).toFixed(2) + ' ' + y0.toFixed(2) + ' ' + (x0 + rr).toFixed(2) + ' ' + y0.toFixed(2) + ' c S'
+    ].join(' ');
+  }
+  function buildExactMmPdf(title, subtitle, lines, drawOps, opts){
+    opts = opts || {};
+    var MM = 2.83464567;
+    var landscape = !!opts.landscape;
+    var W = landscape ? 841.89 : 595.28;
+    var H = landscape ? 595.28 : 841.89;
+    var scalePct = typeof opts.scalePct === 'number' ? opts.scalePct : 100;
+    var safeTitle = pdfEsc(title);
+    var titleSize = safeTitle.length > 68 ? 11.0 : (safeTitle.length > 56 ? 12.2 : 13.5);
+    var ops = [];
+    ops.push('0.08 0.14 0.24 rg');
+    ops.push('BT /F2 ' + titleSize + ' Tf 40 ' + (H - 40).toFixed(2) + ' Td (' + safeTitle + ') Tj ET');
+    ops.push('0.35 0.38 0.44 rg');
+    ops.push('BT /F1 8.8 Tf 40 ' + (H - 54).toFixed(2) + ' Td (' + pdfEsc(subtitle) + ') Tj ET');
+    ops.push('0.10 0.10 0.10 RG 0.8 w 40 ' + (H - 63).toFixed(2) + ' m ' + (W - 40).toFixed(2) + ' ' + (H - 63).toFixed(2) + ' l S');
+    var y = H - 80;
+    for (var i = 0; i < lines.length; i++) {
+      ops.push('0.15 0.17 0.20 rg BT /F1 9 Tf 40 ' + y.toFixed(2) + ' Td (' + pdfEsc(lines[i]) + ') Tj ET');
+      y -= 13;
+    }
+    var barX = 40, barY = 56, barW = 100 * MM;
+    ops.push('0.05 0.05 0.05 RG 1.2 w ' + barX.toFixed(2) + ' ' + barY.toFixed(2) + ' ' + barW.toFixed(2) + ' 14 re S');
+    for (var t = 0; t <= 10; t++) {
+      var tx = barX + t * 10 * MM;
+      ops.push('0.05 0.05 0.05 RG 0.8 w ' + tx.toFixed(2) + ' ' + barY.toFixed(2) + ' m ' + tx.toFixed(2) + ' ' + (barY + (t % 5 === 0 ? 14 : 8)).toFixed(2) + ' l S');
+      ops.push('0.1 0.1 0.1 rg BT /F1 7.5 Tf ' + (tx - 4).toFixed(2) + ' ' + (barY - 11).toFixed(2) + ' Td (' + (t * 10) + (t === 10 ? 'mm' : '') + ') Tj ET');
+    }
+    var scaleBanner = scalePct === 100
+      ? '1:1 SCALE CHECK: Measure this box = EXACTLY 100.0 mm / 3.937 in. Print at 100% Actual Size.'
+      : 'SCALED PREVIEW (' + scalePct.toFixed(1) + '% UNIFORM SCALE): Exceeds single A4 1:1. Bar = 100.0mm true ruler; use DXF/SVG for 1:1.';
+    ops.push('0.1 0.1 0.1 rg BT /F2 8.2 Tf 40 ' + (barY + 20).toFixed(2) + ' Td (' + pdfEsc(scaleBanner) + ') Tj ET');
+    ops.push('0.45 0.48 0.52 rg BT /F1 7.2 Tf 40 24 Td (' + pdfEsc('MIT Open Source Geometry Sheet. Third-party router/instrument names indicate dimensional compatibility only.') + ') Tj ET');
+    var drawBottom = barY + 36;
+    if (typeof drawOps === 'function') {
+      var extra = drawOps(MM, W, H, y - 10, drawBottom);
+      if (extra) ops.push(extra);
+    }
+    var stream = ops.join('\n');
+    var objs = [
+      '1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n',
+      '2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n',
+      '3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + W.toFixed(2) + ' ' + H.toFixed(2) + '] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>\nendobj\n',
+      '4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n',
+      '5 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>\nendobj\n',
+      '6 0 obj\n<< /Length ' + stream.length + ' >>\nstream\n' + stream + '\nendstream\nendobj\n'
+    ];
+    var pdf = '%PDF-1.4\n';
+    var offsets = [0];
+    for (var j = 0; j < objs.length; j++) { offsets.push(pdf.length); pdf += objs[j]; }
+    var xrefPos = pdf.length;
+    pdf += 'xref\n0 ' + (objs.length + 1) + '\n0000000000 65535 f \n';
+    for (var k = 1; k < offsets.length; k++) pdf += String(offsets[k]).padStart(10, '0') + ' 00000 n \n';
+    pdf += 'trailer\n<< /Size ' + (objs.length + 1) + ' /Root 1 0 R >>\nstartxref\n' + xrefPos + '\n%%EOF\n';
+    return pdf;
+  }
+  function buildDxf(lines, circles){
+    var out = ['0','SECTION','2','HEADER','9','$INSUNITS','70','4','0','ENDSEC','0','SECTION','2','ENTITIES'];
+    for (var i = 0; i < lines.length; i++) {
+      var g = lines[i];
+      out.push('0','LINE','8',g[0],'10',g[1].toFixed(3),'20',g[2].toFixed(3),'11',g[3].toFixed(3),'21',g[4].toFixed(3));
+    }
+    for (var j = 0; j < (circles || []).length; j++) {
+      var c = circles[j];
+      out.push('0','CIRCLE','8',c[0],'10',c[1].toFixed(3),'20',c[2].toFixed(3),'40',c[3].toFixed(3));
+    }
+    out.push('0','ENDSEC','0','EOF','');
+    return out.join('\n');
+  }
+
+  var LANG = (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang || 'en').slice(0, 2);
+  var T = ({
+    en: { copied: 'Copied!', conflict: 'CONFLICT', flush: 'Flush 1:1', tpl: 'Template', cav: 'Cavity', plate: 'Plate', collar: 'Collar', margin: 'Margin',
+          cBit: 'CONFLICT: bit exceeds bushing bore ID.', cBore: 'COLLISION: radial bore clearance < 0.80mm.', cCorner: 'IMPOSSIBLE CORNER: bit radius exceeds desired R.', cDepth: 'BOTTOM-OUT RISK: plate clearance < 1.0mm (use 8mm/10mm cast PMMA).',
+          safe: 'SAFE GEOMETRY: Offset +{off}mm/side, bore clearance {bore}, depth margin +{dm}mm.' },
+    de: { copied: 'Kopiert!', conflict: 'KONFLIKT', flush: 'Bündig 1:1', tpl: 'Schablone', cav: 'Tasche', plate: 'Platte', collar: 'Ring', margin: 'Reserve',
+          cBit: 'KONFLIKT: Fräser größer als Kopierring-Innenbohrung.', cBore: 'KOLLISION: Radialspiel im Ring < 0,80mm.', cCorner: 'UNMÖGLICHER RADIUS: Fräser-R größer als Ziel-R.', cDepth: 'AUFSETZRISIKO: Tiefenreserve < 1,0mm (8mm/10mm gegossenes PMMA nutzen).',
+          safe: 'SICHERE GEOMETRIE: Versatz +{off}mm/Seite, Radialspiel {bore}, Tiefenreserve +{dm}mm.' },
+    fr: { copied: 'Copié !', conflict: 'CONFLIT', flush: 'Copie 1:1', tpl: 'Gabarit', cav: 'Cavité', plate: 'Plaque', collar: 'Bague', margin: 'Marge',
+          cBit: 'CONFLIT : la fraise dépasse l\'alésage de la bague.', cBore: 'COLLISION : jeu radial < 0,80mm.', cCorner: 'RAYON IMPOSSIBLE : rayon fraise > rayon cible.', cDepth: 'RISQUE DE TALONNAGE : marge < 1,0mm (PMMA coulé 8/10mm recommandé).',
+          safe: 'GÉOMÉTRIE SÛRE : Décalage +{off}mm/côté, jeu {bore}, marge hauteur +{dm}mm.' },
+    es: { copied: '¡Copiado!', conflict: 'CONFLICTO', flush: 'Copia 1:1', tpl: 'Plantilla', cav: 'Cavidad', plate: 'Placa', collar: 'Collarín', margin: 'Margen',
+          cBit: 'CONFLICTO: la fresa supera el orificio interno del casquillo.', cBore: 'COLISIÓN: holgura radial < 0,80mm.', cCorner: 'RADIO IMPOSIBLE: radio de fresa > radio objetivo.', cDepth: 'RIESGO DE TOPE: margen < 1,0mm (use metacrilato colado 8/10mm).',
+          safe: 'GEOMETRÍA SEGURA: Offset +{off}mm/lado, holgura {bore}, margen altura +{dm}mm.' },
+    it: { copied: 'Copiato!', conflict: 'CONFLITTO', flush: 'Copia 1:1', tpl: 'Dima', cav: 'Cavità', plate: 'Lastra', collar: 'Collare', margin: 'Margine',
+          cBit: 'CONFLITTO: fresa maggiore del foro interno della boccola.', cBore: 'COLLISIONE: gioco radiale < 0,80mm.', cCorner: 'RAGGIO IMPOSSIBILE: raggio fresa > raggio target.', cDepth: 'RISCHIO URTO: margine < 1,0mm (usa PMMA colato 8/10mm).',
+          safe: 'GEOMETRIA SICURA: Offset +{off}mm/lato, gioco {bore}, margine +{dm}mm.' },
+    ja: { copied: 'コピー済み', conflict: '干渉エラー', flush: '1:1直接', tpl: '治具', cav: '加工穴', plate: '板厚', collar: 'カラー', margin: '余裕',
+          cBit: '干渉エラー：ビット径がガイド内径を超えています。', cBore: '接触危険：内径片側クリアランスが0.80mm未満です。', cCorner: '加工不可R：ビット半径より小さい角Rは削れません。', cDepth: '底付き危険：板厚余裕が1.0mm未満です（8/10mmキャストPMMA推奨）。',
+          safe: '安全判定OK：片側オフセット +{off}mm・内径余裕 {bore}・板厚余裕 +{dm}mm' }
+  })[LANG] || null;
+  if (!T) T = { copied: 'Copied!', conflict: 'CONFLICT', flush: 'Flush 1:1', tpl: 'Template', cav: 'Cavity', plate: 'Plate', collar: 'Collar', margin: 'Margin', cBit: 'CONFLICT: bit exceeds bushing bore ID.', cBore: 'COLLISION: radial bore clearance < 0.80mm.', cCorner: 'IMPOSSIBLE CORNER: bit radius exceeds desired R.', cDepth: 'BOTTOM-OUT RISK: plate clearance < 1.0mm.', safe: 'SAFE GEOMETRY: Offset +{off}mm/side, bore clearance {bore}, depth margin +{dm}mm.' };
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy-target]');
+    if (!btn) return;
+    var el = document.getElementById(btn.getAttribute('data-copy-target'));
+    if (!el || !navigator.clipboard) return;
+    navigator.clipboard.writeText(el.textContent || el.value || '').then(function(){
+      var o = btn.textContent; btn.textContent = T.copied; setTimeout(function(){ btn.textContent = o; }, 1500);
+    }).catch(function(){});
+  });
+
+  function calc(){
+    var bRaw = String((document.getElementById('cr-bushing') || {}).value || '15.875|13.49|6.35').split('|');
+    var od = Number(bRaw[0]), id = Number(bRaw[1]), collarH = Number(bRaw[2]);
+    var bit = Number((document.getElementById('cr-bit') || {}).value || 6.35);
+    var wantR = Math.max(1, Math.min(50, Number((document.getElementById('cr-want-r') || {}).value || 6)));
+    var plateT = Number((document.getElementById('cr-plate-t') || {}).value || 8);
+    var isFlush = od === 0;
+    var bitConflict = !isFlush && (bit >= od || bit >= id);
+    var offset = (isFlush || bitConflict) ? 0 : (od - bit) / 2;
+    var minCavR = bit / 2;
+    var minTplR = isFlush ? minCavR : od / 2;
+    var reqTplR = bitConflict ? 0 : Math.max(minTplR, wantR + offset);
+    var boreClr = isFlush ? 99 : (id - bit) / 2;
+    var boreWarn = !isFlush && !bitConflict && boreClr < 0.80;
+    var depthMargin = isFlush ? (plateT - 4.8) : (plateT - collarH);
+    var issues = [];
+    if (bitConflict) {
+      issues.push(T.cBit + ' (' + bit.toFixed(2) + 'mm >= ' + id.toFixed(2) + 'mm ID)');
+    } else if (boreWarn) {
+      issues.push(T.cBore + ' (' + boreClr.toFixed(2) + 'mm)');
+    }
+    if (wantR + 0.001 < minCavR) issues.push(T.cCorner + ' (R' + minCavR.toFixed(2) + 'mm)');
+    if (depthMargin < 1.0) issues.push(T.cDepth + ' (' + depthMargin.toFixed(2) + 'mm)');
+
+    var box = document.getElementById('cr-status-box');
+    if (box) {
+      box.className = issues.length ? 'warn-box' : 'ok-box';
+      box.textContent = issues.length ? issues.join(' ') : T.safe.replace('{off}', offset.toFixed(2)).replace('{bore}', isFlush ? T.flush : boreClr.toFixed(2) + 'mm').replace('{dm}', depthMargin.toFixed(2));
+    }
+    var set = function(elId, txt){ var x = document.getElementById(elId); if (x) x.textContent = txt; };
+    set('cr-min-cav', 'R ' + minCavR.toFixed(2) + ' mm');
+    set('cr-req-tpl', bitConflict ? T.conflict : ('R ' + reqTplR.toFixed(2) + ' mm'));
+    set('cr-bore-clr', isFlush ? T.flush : (boreClr <= 0 ? T.conflict : boreClr.toFixed(2) + ' mm'));
+    set('cr-depth-clr', (depthMargin >= 0 ? '+' : '') + depthMargin.toFixed(2) + ' mm');
+
+    var svg = document.getElementById('cr-diagram');
+    if (svg) {
+      var scale = 3.2;
+      var effTplR = bitConflict ? minCavR : reqTplR;
+      var tr = Math.min(54, Math.max(12, effTplR * scale));
+      var cr = Math.min(44, Math.max(8, Math.max(wantR, minCavR) * scale));
+      var clrColor = issues.length ? '#B91C1C' : '#059669';
+      svg.innerHTML =
+        '<rect x="20" y="16" width="180" height="120" rx="' + tr.toFixed(1) + '" fill="none" stroke="#0F4C81" stroke-width="2.2" stroke-dasharray="5 3"/>' +
+        '<rect x="38" y="34" width="144" height="84" rx="' + cr.toFixed(1) + '" fill="rgba(15,76,129,0.09)" stroke="#B45309" stroke-width="2"/>' +
+        '<text x="110" y="72" text-anchor="middle" fill="#0F4C81" font-size="11" font-family="monospace" font-weight="700">' + (bitConflict ? T.conflict : T.tpl + ' R' + reqTplR.toFixed(2) + 'mm') + '</text>' +
+        '<text x="110" y="90" text-anchor="middle" fill="#92400E" font-size="11" font-family="monospace">' + T.cav + ' R' + Math.max(wantR, minCavR).toFixed(2) + 'mm</text>' +
+        '<rect x="232" y="28" width="166" height="' + Math.min(68, plateT * 6.5).toFixed(1) + '" fill="rgba(15,76,129,0.12)" stroke="#0F4C81" stroke-width="1.6"/>' +
+        '<rect x="292" y="28" width="46" height="' + Math.min(68, (isFlush ? 4.8 : collarH) * 6.5).toFixed(1) + '" fill="rgba(217,119,6,0.35)" stroke="#B45309" stroke-width="1.5"/>' +
+        '<text x="315" y="114" text-anchor="middle" fill="' + clrColor + '" font-size="11" font-family="monospace" font-weight="700">' + T.plate + ' ' + plateT + 'mm / ' + T.collar + ' ' + (isFlush ? '4.8' : collarH.toFixed(1)) + 'mm</text>' +
+        '<text x="315" y="132" text-anchor="middle" fill="#334155" font-size="10.5" font-family="monospace">' + T.margin + ': ' + (depthMargin >= 0 ? '+' : '') + depthMargin.toFixed(2) + 'mm</text>';
+    }
+    
+    return { od: od, id: id, collarH: collarH, bit: bit, wantR: wantR, plateT: plateT, bitConflict: bitConflict, boreWarn: boreWarn, offset: offset, minCavR: minCavR, reqTplR: reqTplR, boreClr: boreClr, depthMargin: depthMargin };
+  }
+
+  var pdfBtn = document.getElementById('cr-dl-pdf');
+  if (pdfBtn) pdfBtn.addEventListener('click', function(){
+    var s = calc();
+    var cavR = Math.max(s.wantR, s.minCavR);
+    var tplR = s.bitConflict ? cavR : s.reqTplR;
+    var needW = (tplR * 2 + cavR * 2 + 16);
+    var needH = Math.max(tplR, cavR) * 2 + 14;
+    var fitsPortrait = needW <= 178 && needH <= 185;
+    var fitsLandscape = needW <= 260 && needH <= 122;
+    var landscape = !fitsPortrait && (fitsLandscape || needW > needH);
+    var availW = landscape ? 260 : 178, availH = landscape ? 122 : 185;
+    var isTrue1to1 = needW <= availW && needH <= availH;
+    var scale = isTrue1to1 ? 1.0 : Math.min(availW / needW, availH / needH);
+    var scalePct = isTrue1to1 ? 100 : scale * 100;
+    var boreStatus = s.bitConflict ? 'CONFLICT (Bit >= Bore ID)' : (s.boreWarn ? 'BORE COLLISION WARNING (' + s.boreClr.toFixed(2) + 'mm < 0.80mm)' : (s.od === 0 ? 'Flush 1:1' : s.boreClr.toFixed(2) + ' mm SAFE'));
+    var pdf = buildExactMmPdf(
+      isTrue1to1 ? 'Open Woodworking Toolkit - 1:1 Corner Radius & Clearance Sheet' : 'Open Woodworking Toolkit - Corner Radius Sheet (SCALED ' + scalePct.toFixed(1) + '%)',
+      isTrue1to1 ? 'MIT Open Source | github.com/sk8833192-ship-it/router-bushing-offset-specs' : 'MIT Open Source | Scaled Preview - Use DXF for Exact 1:1',
+      [
+        'Bushing OD: ' + s.od.toFixed(3) + ' mm | Bore ID: ' + s.id.toFixed(2) + ' mm | Bore Clearance: ' + boreStatus,
+        'Router Bit Dia: ' + s.bit.toFixed(3) + ' mm | Per-Side Offset: ' + (s.bitConflict ? 'CONFLICT (Bit >= Bore ID)' : '+' + s.offset.toFixed(3) + ' mm'),
+        'Min Routed Corner: R ' + s.minCavR.toFixed(2) + ' mm | Required Template Corner: ' + (s.bitConflict ? 'CONFLICT' : 'R ' + s.reqTplR.toFixed(2) + ' mm'),
+        'Template Plate Thickness: ' + s.plateT.toFixed(1) + ' mm | Vertical Depth Margin: ' + (s.depthMargin >= 0 ? '+' : '') + s.depthMargin.toFixed(2) + ' mm'
+      ],
+      function(MM, W, H, topY, drawBottom){
+        var r1 = tplR * scale * MM;
+        var r2 = cavR * scale * MM;
+        var gap = 14 * scale * MM;
+        var totalW = r1 * 2 + gap + r2 * 2;
+        var startX = (W - totalW) / 2;
+        var cx1 = startX + r1;
+        var cx2 = startX + r1 * 2 + gap + r2;
+        var cy = (topY + drawBottom) / 2;
+        var ops = [];
+        ops.push('0.06 0.30 0.51 RG 1.2 w ' + pdfCircleOp(cx1, cy, r1));
+        ops.push('0.06 0.30 0.51 rg BT /F2 8 Tf ' + (cx1 - 36).toFixed(2) + ' ' + (cy - r1 - 12).toFixed(2) + ' Td (' + pdfEsc(s.bitConflict ? 'CONFLICT' : 'Template R' + tplR.toFixed(2) + 'mm') + ') Tj ET');
+        ops.push('0.80 0.15 0.15 RG 1.2 w ' + pdfCircleOp(cx2, cy, r2));
+        ops.push('0.80 0.15 0.15 rg BT /F2 8 Tf ' + (cx2 - 32).toFixed(2) + ' ' + (cy - r2 - 12).toFixed(2) + ' Td (' + pdfEsc('Cavity R' + cavR.toFixed(2) + 'mm') + ') Tj ET');
+        return ops.join('\n');
+      },
+      { landscape: landscape, scalePct: scalePct }
+    );
+    downloadBlob('open-woodworking-corner-radius-R' + tplR.toFixed(1) + 'mm.pdf', pdf, 'application/pdf');
+  });
+
+  var dxfBtn = document.getElementById('cr-dl-dxf');
+  if (dxfBtn) dxfBtn.addEventListener('click', function(){
+    var s = calc();
+    var r2 = Math.max(s.wantR, s.minCavR);
+    var r1 = s.bitConflict ? r2 : s.reqTplR;
+    var pad = 12, gap = 12;
+    var cx1 = pad + r1, cx2 = cx1 + r1 + gap + r2;
+    var fw = cx2 + r2 + pad, fh = Math.max(r1, r2) * 2 + pad * 2, cy = fh / 2;
+    var dxf = buildDxf(
+      [['FRAME',0,0,fw,0],['FRAME',fw,0,fw,fh],['FRAME',fw,fh,0,fh],['FRAME',0,fh,0,0]],
+      [['TEMPLATE_CORNER_R', cx1, cy, r1], ['CAVITY_CORNER_R', cx2, cy, r2]]
+    );
+    downloadBlob('open-woodworking-corner-radius-R' + r1.toFixed(1) + 'mm.dxf', dxf, 'application/dxf');
+  });
+
+  ['cr-bushing','cr-bit','cr-want-r','cr-plate-t'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('change', calc); el.addEventListener('input', calc); }
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

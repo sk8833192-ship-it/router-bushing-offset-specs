@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2739 >>
+stream
+0.06 0.14 0.28 rg
+BT /F2 12.5 Tf 38.0 797.89 Td (P-90 Style Soapbar Cavity 1:1 8mm Template \(86.5x35.5mm\)) Tj ET
+0.32 0.37 0.44 rg
+BT /F1 8.8 Tf 38.0 782.89 Td (RouterJigLab 1:1 Precision Gauge | https://acrylicjig.com/tools/guitar-cavity-aligner.html) Tj ET
+0.12 0.12 0.12 RG 0.8 w 38.0 774.89 m 557.28 774.89 l S
+0.15 0.18 0.22 rg BT /F1 8.8 Tf 38.0 758.89 Td (Outer Plate: 145.0 x 95.0 x 8.0 mm | Cavity Opening: 86.5 x 35.5 mm) Tj ET
+0.15 0.18 0.22 rg BT /F1 8.8 Tf 38.0 745.89 Td (86.5x35.5mm tight R6.5mm soapbar corners, anti-parallax centerline) Tj ET
+0.15 0.18 0.22 rg BT /F1 8.8 Tf 38.0 732.89 Td (Verify pickup cover / neck heel clearance on 1:1 printout before routing body blank.) Tj ET
+0.06 0.30 0.51 RG 1.00 w 92.13 276.30 411.02 269.29 re S
+0.80 0.15 0.15 RG 1.00 w 175.04 360.63 245.20 100.63 re S
+0.45 0.50 0.58 RG 0.45 w [3 2] 0 d 79.54 410.94 m 515.74 410.94 l S [] 0 d
+0.45 0.50 0.58 RG 0.45 w [3 2] 0 d 297.64 246.54 m 297.64 575.35 l S [] 0 d
+0.05 0.05 0.05 RG 1.1 w 38.00 66.00 283.46 14 re S
+0.05 0.05 0.05 RG 0.75 w 38.00 66.00 m 38.00 80.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 34.50 56.00 Td (0) Tj ET
+0.05 0.05 0.05 RG 0.75 w 66.35 66.00 m 66.35 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 62.85 56.00 Td (10) Tj ET
+0.05 0.05 0.05 RG 0.75 w 94.69 66.00 m 94.69 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 91.19 56.00 Td (20) Tj ET
+0.05 0.05 0.05 RG 0.75 w 123.04 66.00 m 123.04 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 119.54 56.00 Td (30) Tj ET
+0.05 0.05 0.05 RG 0.75 w 151.39 66.00 m 151.39 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 147.89 56.00 Td (40) Tj ET
+0.05 0.05 0.05 RG 0.75 w 179.73 66.00 m 179.73 80.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 176.23 56.00 Td (50) Tj ET
+0.05 0.05 0.05 RG 0.75 w 208.08 66.00 m 208.08 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 204.58 56.00 Td (60) Tj ET
+0.05 0.05 0.05 RG 0.75 w 236.43 66.00 m 236.43 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 232.93 56.00 Td (70) Tj ET
+0.05 0.05 0.05 RG 0.75 w 264.77 66.00 m 264.77 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 261.27 56.00 Td (80) Tj ET
+0.05 0.05 0.05 RG 0.75 w 293.12 66.00 m 293.12 74.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 289.62 56.00 Td (90) Tj ET
+0.05 0.05 0.05 RG 0.75 w 321.46 66.00 m 321.46 80.00 l S
+0.1 0.1 0.1 rg BT /F1 7.2 Tf 317.96 56.00 Td (100mm) Tj ET
+0.1 0.1 0.1 rg BT /F2 8.2 Tf 38.0 85.00 Td (1:1 SCALE CHECK: Measure box = EXACTLY 100.0 mm / 3.937 in. Print at 100% Actual Size.) Tj ET
+0.35 0.40 0.48 rg BT /F1 6.5 Tf 38.0 38 Td (Independent workshop gauge \(not affiliated with or endorsed by Porter-Cable, Festool, Makita, Bosch, Trend, Blum, or guitar brands\).) Tj ET
+0.35 0.40 0.48 rg BT /F1 7.5 Tf 38.0 26 Td (RouterJigLab Open Engineering Suite | https://acrylicjig.com/tools/bushing-offset-calculator.html | CC-BY-4.0) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3193
+%%EOF

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bowtie / Butterfly Key Proportion &amp; Matched Positive-Plug Generator (Open MIT Utility)</title>
+  <meta name="description" content="Calculate structurally sound 1:6, 1:7, or 1:8 bowtie / Dutchman key geometry from your walnut or oak slab crack width, plus exact mitered female cavity and matched positive-plug template dimensions with 1:1 SVG, DXF &amp; PDF export." />
+  <style>
+    :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--border:#cbd5e1;--brand:#0f4c81;--warn-bg:#fef2f2;--warn-ink:#991b1b;--ok-bg:#ecfdf5;--ok-ink:#065f46}
+    *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    .wrap{max-width:980px;margin:0 auto;padding:20px 16px}.topbar{background:#0f172a;color:#e2e8f0;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    .topbar a{color:#93c5fd;text-decoration:none;font-weight:600}.nav-links{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 20px}
+    .nav-links a{padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600}
+    .nav-links a.active{background:var(--brand);color:#fff;border-color:var(--brand)}.tool-widget-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    @media(max-width:760px){.tool-widget-grid{grid-template-columns:1fr}}.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+    .field{margin-bottom:12px}.field label{display:block;font-size:13px;font-weight:600;margin-bottom:4px;color:#334155}
+    .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff}
+    .field-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.eyebrow{display:inline-block;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);font-weight:700}
+    .ok-box{background:var(--ok-bg);color:var(--ok-ink);border:1px solid #a7f3d0;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .warn-box{background:var(--warn-bg);color:var(--warn-ink);border:1px solid #fecaca;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .tool-kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.tool-kpi{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+    .tool-kpi span{display:block;font-size:11.5px;color:var(--muted)}.tool-kpi strong{font-size:15px;color:var(--ink)}
+    .btn-row{display:flex;gap:8px;flex-wrap:wrap}.btn{display:inline-block;padding:9px 13px;border-radius:8px;border:1px solid var(--border);background:#fff;color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;text-align:center}
+    .btn-ghost:hover{background:#f1f5f9}footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span><strong>Open Woodworking Geometry Toolkit</strong> · MIT License</span><a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs" target="_blank" rel="noopener">GitHub Spec Dataset</a></div>
+  <main class="wrap">
+    <span class="eyebrow">Open MIT Engineering Utility · Zero Login</span>
+    <h1 style="margin:6px 0 8px;">Bowtie / Butterfly Key Proportion &amp; Matched Positive-Plug Generator</h1>
+    <p style="color:var(--muted);font-size:14.5px;">Calculate structurally sound 1:6, 1:7, or 1:8 bowtie / Dutchman key geometry from your walnut or oak slab crack width, plus exact mitered female cavity and matched positive-plug template dimensions with 1:1 SVG, DXF &amp; PDF export.</p>
+    
+    <nav class="nav-links" aria-label="Open Woodworking Calculators">
+      <a href="index.html">Suite Home</a>
+      <a href="bushing-offset-calculator.html">Bushing Offset</a>
+      <a href="corner-radius-checker.html">Corner Radius</a>
+      <a href="bowtie-ratio-generator.html" class="active">Bowtie Ratios</a>
+      <a href="guitar-cavity-aligner.html">Guitar Cavities</a>
+      <a href="printable-template-exporter.html">1:1 Print &amp; DXF</a>
+    </nav>
+    
+    <div class="tool-widget-grid">
+      <div class="card">
+        <h2 style="margin-top:0;font-size:20px;">1. Slab Crack &amp; Bowtie Parameters</h2>
+        <div class="field-grid-2">
+          <div class="field">
+            <label for="bt-len">Bowtie Length (mm)</label>
+            <input id="bt-len" type="number" min="40" max="200" step="1" value="85" />
+          </div>
+          <div class="field">
+            <label for="bt-slab">Slab Thickness (mm)</label>
+            <input id="bt-slab" type="number" min="18" max="120" step="1" value="45" />
+          </div>
+        </div>
+        <div class="field-grid-2">
+          <div class="field">
+            <label for="bt-crack">Crack Width (mm)</label>
+            <input id="bt-crack" type="number" min="1" max="35" step="1" value="8" />
+          </div>
+          <div class="field">
+            <label for="bt-ratio">Dovetail Taper Ratio</label>
+            <select id="bt-ratio">
+              <option value="6">1:6 Aggressive (9.5°/side — Heavy Split)</option>
+              <option value="7" selected>1:7 Classic Hardwood (8.1°/side)</option>
+              <option value="8">1:8 Slim Architectural (7.1°/side)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="bt-kit">Inlay Bushing &amp; Bit Setup</label>
+          <select id="bt-kit">
+            <option value="9.525|3.175">3/8&quot; Brass Inlay Collar + 1/8&quot; Spiral (+3.18mm/side)</option>
+            <option value="15.875|6.35">5/8&quot; Porter-Cable Collar + 1/4&quot; Spiral (+4.76mm/side)</option>
+            <option value="17|6">17mm Festool Ring + 6mm Spiral (+5.50mm/side)</option>
+            <option value="0|6.35">Flush-Trim Bearing Bit 1:1 (0.00mm Offset)</option>
+          </select>
+        </div>
+      </div>
+      <div class="card tool-result-card">
+        <span class="eyebrow">Calculated Bowtie &amp; Template Geometry</span>
+        <div id="bt-status" class="ok-box" style="margin-top:6px;">Balanced structural bowtie proportion.</div>
+        <div class="tool-kpi-grid">
+          <div class="tool-kpi"><span>End Width × Waist</span><strong id="bt-dims">42.0 × 29.9 mm</strong></div>
+          <div class="tool-kpi"><span>Recommended Depth</span><strong id="bt-depth">18.0 mm</strong></div>
+          <div class="tool-kpi"><span>Female Template Cut</span><strong id="bt-female">91.4 × 49.3 mm</strong></div>
+          <div class="tool-kpi"><span>Matched Plug Ref</span><strong id="bt-plug">85.0 × 42.0 mm</strong></div>
+        </div>
+        <svg id="bt-svg" viewBox="0 0 420 155" role="img" aria-label="1:1 Bowtie proportion blueprint" style="width:100%;height:auto;margin:12px 0;border:1px solid var(--border);border-radius:8px;background:var(--bg);"></svg>
+        <div class="btn-row" style="margin-bottom:10px;">
+          <button type="button" id="bt-dl-svg" class="btn btn-ghost" style="flex:1;">Download 1:1 SVG</button>
+          <button type="button" id="bt-dl-dxf" class="btn btn-ghost" style="flex:1;">Download 1:1 DXF</button>
+          <button type="button" id="bt-dl-pdf" class="btn btn-ghost" style="flex:1;">1:1 Calibration PDF</button>
+        </div>
+        
+      </div>
+    </div>
+    <footer>MIT Open Source Engineering Utility · Open Dataset: <a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs/blob/main/specs.json" target="_blank" rel="noopener">GitHub CC-BY-4.0 specs.json</a> · Independent woodworking calculator.</footer>
+  </main>
+  <script>
+(function(){
+  try { if (new URLSearchParams(location.search || '').get('embed') === '1') document.body.classList.add('is-embed-mode'); } catch (e) {}
+  
+  
+  function downloadBlob(filename, content, mime){
+    try {
+      var blob = new Blob([content], { type: mime });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 1500);
+    } catch (e) {}
+  }
+  function pdfEsc(s){
+    var clean = String(s || '')
+      .replace(/\u00d7/g, 'x')
+      .replace(/\u00b0/g, ' deg')
+      .replace(/\u00b1/g, '+/-')
+      .replace(/\u00d8|\u2300/g, 'Dia ')
+      .replace(/[\u2013\u2014]/g, '-')
+      .replace(/\u00b7/g, '|')
+      .replace(/\u2192/g, '->')
+      .replace(/[\u201c\u201d]/g, '"')
+      .replace(/[\u2018\u2019]/g, "'");
+    return clean.replace(/[\u0080-\uffff]/g, '').replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
+  }
+  function pdfCircleOp(cx, cy, r){
+    var k = 0.55228475 * r;
+    return (cx + r).toFixed(2) + ' ' + cy.toFixed(2) + ' m ' +
+      (cx + r).toFixed(2) + ' ' + (cy + k).toFixed(2) + ' ' + (cx + k).toFixed(2) + ' ' + (cy + r).toFixed(2) + ' ' + cx.toFixed(2) + ' ' + (cy + r).toFixed(2) + ' c ' +
+      (cx - k).toFixed(2) + ' ' + (cy + r).toFixed(2) + ' ' + (cx - r).toFixed(2) + ' ' + (cy + k).toFixed(2) + ' ' + (cx - r).toFixed(2) + ' ' + cy.toFixed(2) + ' c ' +
+      (cx - r).toFixed(2) + ' ' + (cy - k).toFixed(2) + ' ' + (cx - k).toFixed(2) + ' ' + (cy - r).toFixed(2) + ' ' + cx.toFixed(2) + ' ' + (cy - r).toFixed(2) + ' c ' +
+      (cx + k).toFixed(2) + ' ' + (cy - r).toFixed(2) + ' ' + (cx + r).toFixed(2) + ' ' + (cy - k).toFixed(2) + ' ' + (cx + r).toFixed(2) + ' ' + cy.toFixed(2) + ' c S';
+  }
+  function pdfRoundedRectOp(x, y, w, h, r){
+    var rr = Math.max(0, Math.min(r || 0, w / 2, h / 2));
+    if (rr < 0.25) return x.toFixed(2) + ' ' + y.toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) + ' re S';
+    var k = 0.55228475 * rr;
+    var x0 = x, y0 = y, x1 = x + w, y1 = y + h;
+    return [
+      (x0 + rr).toFixed(2) + ' ' + y0.toFixed(2) + ' m',
+      (x1 - rr).toFixed(2) + ' ' + y0.toFixed(2) + ' l',
+      (x1 - rr + k).toFixed(2) + ' ' + y0.toFixed(2) + ' ' + x1.toFixed(2) + ' ' + (y0 + rr - k).toFixed(2) + ' ' + x1.toFixed(2) + ' ' + (y0 + rr).toFixed(2) + ' c',
+      x1.toFixed(2) + ' ' + (y1 - rr).toFixed(2) + ' l',
+      x1.toFixed(2) + ' ' + (y1 - rr + k).toFixed(2) + ' ' + (x1 - rr + k).toFixed(2) + ' ' + y1.toFixed(2) + ' ' + (x1 - rr).toFixed(2) + ' ' + y1.toFixed(2) + ' c',
+      (x0 + rr).toFixed(2) + ' ' + y1.toFixed(2) + ' l',
+      (x0 + rr - k).toFixed(2) + ' ' + y1.toFixed(2) + ' ' + x0.toFixed(2) + ' ' + (y1 - rr + k).toFixed(2) + ' ' + x0.toFixed(2) + ' ' + (y1 - rr).toFixed(2) + ' c',
+      x0.toFixed(2) + ' ' + (y0 + rr).toFixed(2) + ' l',
+      x0.toFixed(2) + ' ' + (y0 + rr - k).toFixed(2) + ' ' + (x0 + rr - k).toFixed(2) + ' ' + y0.toFixed(2) + ' ' + (x0 + rr).toFixed(2) + ' ' + y0.toFixed(2) + ' c S'
+    ].join(' ');
+  }
+  function buildExactMmPdf(title, subtitle, lines, drawOps, opts){
+    opts = opts || {};
+    var MM = 2.83464567;
+    var landscape = !!opts.landscape;
+    var W = landscape ? 841.89 : 595.28;
+    var H = landscape ? 595.28 : 841.89;
+    var scalePct = typeof opts.scalePct === 'number' ? opts.scalePct : 100;
+    var safeTitle = pdfEsc(title);
+    var titleSize = safeTitle.length > 68 ? 11.0 : (safeTitle.length > 56 ? 12.2 : 13.5);
+    var ops = [];
+    ops.push('0.08 0.14 0.24 rg');
+    ops.push('BT /F2 ' + titleSize + ' Tf 40 ' + (H - 40).toFixed(2) + ' Td (' + safeTitle + ') Tj ET');
+    ops.push('0.35 0.38 0.44 rg');
+    ops.push('BT /F1 8.8 Tf 40 ' + (H - 54).toFixed(2) + ' Td (' + pdfEsc(subtitle) + ') Tj ET');
+    ops.push('0.10 0.10 0.10 RG 0.8 w 40 ' + (H - 63).toFixed(2) + ' m ' + (W - 40).toFixed(2) + ' ' + (H - 63).toFixed(2) + ' l S');
+    var y = H - 80;
+    for (var i = 0; i < lines.length; i++) {
+      ops.push('0.15 0.17 0.20 rg BT /F1 9 Tf 40 ' + y.toFixed(2) + ' Td (' + pdfEsc(lines[i]) + ') Tj ET');
+      y -= 13;
+    }
+    var barX = 40, barY = 56, barW = 100 * MM;
+    ops.push('0.05 0.05 0.05 RG 1.2 w ' + barX.toFixed(2) + ' ' + barY.toFixed(2) + ' ' + barW.toFixed(2) + ' 14 re S');
+    for (var t = 0; t <= 10; t++) {
+      var tx = barX + t * 10 * MM;
+      ops.push('0.05 0.05 0.05 RG 0.8 w ' + tx.toFixed(2) + ' ' + barY.toFixed(2) + ' m ' + tx.toFixed(2) + ' ' + (barY + (t % 5 === 0 ? 14 : 8)).toFixed(2) + ' l S');
+      ops.push('0.1 0.1 0.1 rg BT /F1 7.5 Tf ' + (tx - 4).toFixed(2) + ' ' + (barY - 11).toFixed(2) + ' Td (' + (t * 10) + (t === 10 ? 'mm' : '') + ') Tj ET');
+    }
+    var scaleBanner = scalePct === 100
+      ? '1:1 SCALE CHECK: Measure this box = EXACTLY 100.0 mm / 3.937 in. Print at 100% Actual Size.'
+      : 'SCALED PREVIEW (' + scalePct.toFixed(1) + '% UNIFORM SCALE): Exceeds single A4 1:1. Bar = 100.0mm true ruler; use DXF/SVG for 1:1.';
+    ops.push('0.1 0.1 0.1 rg BT /F2 8.2 Tf 40 ' + (barY + 20).toFixed(2) + ' Td (' + pdfEsc(scaleBanner) + ') Tj ET');
+    ops.push('0.45 0.48 0.52 rg BT /F1 7.2 Tf 40 24 Td (' + pdfEsc('MIT Open Source Geometry Sheet. Third-party router/instrument names indicate dimensional compatibility only.') + ') Tj ET');
+    var drawBottom = barY + 36;
+    if (typeof drawOps === 'function') {
+      var extra = drawOps(MM, W, H, y - 10, drawBottom);
+      if (extra) ops.push(extra);
+    }
+    var stream = ops.join('\n');
+    var objs = [
+      '1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n',
+      '2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n',
+      '3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + W.toFixed(2) + ' ' + H.toFixed(2) + '] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>\nendobj\n',
+      '4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n',
+      '5 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>\nendobj\n',
+      '6 0 obj\n<< /Length ' + stream.length + ' >>\nstream\n' + stream + '\nendstream\nendobj\n'
+    ];
+    var pdf = '%PDF-1.4\n';
+    var offsets = [0];
+    for (var j = 0; j < objs.length; j++) { offsets.push(pdf.length); pdf += objs[j]; }
+    var xrefPos = pdf.length;
+    pdf += 'xref\n0 ' + (objs.length + 1) + '\n0000000000 65535 f \n';
+    for (var k = 1; k < offsets.length; k++) pdf += String(offsets[k]).padStart(10, '0') + ' 00000 n \n';
+    pdf += 'trailer\n<< /Size ' + (objs.length + 1) + ' /Root 1 0 R >>\nstartxref\n' + xrefPos + '\n%%EOF\n';
+    return pdf;
+  }
+  function buildDxf(lines, circles){
+    var out = ['0','SECTION','2','HEADER','9','$INSUNITS','70','4','0','ENDSEC','0','SECTION','2','ENTITIES'];
+    for (var i = 0; i < lines.length; i++) {
+      var g = lines[i];
+      out.push('0','LINE','8',g[0],'10',g[1].toFixed(3),'20',g[2].toFixed(3),'11',g[3].toFixed(3),'21',g[4].toFixed(3));
+    }
+    for (var j = 0; j < (circles || []).length; j++) {
+      var c = circles[j];
+      out.push('0','CIRCLE','8',c[0],'10',c[1].toFixed(3),'20',c[2].toFixed(3),'40',c[3].toFixed(3));
+    }
+    out.push('0','ENDSEC','0','EOF','');
+    return out.join('\n');
+  }
+
+  var LANG = (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang || 'en').slice(0, 2);
+  var T = ({
+    en: { copied: 'Copied!', ok: 'Structural pass: {L}mm key spans {x}x crack width ({deg}°/side, mitered offset +{off}mm).', warn: 'Short span warning: increase bowtie length to at least {min}mm (5x crack width).', key: 'Key', fem: 'Female Cut' },
+    de: { copied: 'Kopiert!', ok: 'Statisch geprüft: {L}mm Schmetterling überbrückt {x}x Rissbreite ({deg}°/Seite, Gehrungsversatz +{off}mm).', warn: 'Warnung: Schmetterling-Länge auf mind. {min}mm (5x Rissbreite) erhöhen.', key: 'Einlage', fem: 'Schablone' },
+    fr: { copied: 'Copié !', ok: 'Validation structurelle : papillon {L}mm = {x}x la fissure ({deg}°/côté, décalage +{off}mm).', warn: 'Portée courte : augmentez la longueur à au moins {min}mm (5x la fissure).', key: 'Clé', fem: 'Mortaise' },
+    es: { copied: '¡Copiado!', ok: 'Aprobado estructural: mariposa {L}mm cubre {x}x la grieta ({deg}°/lado, offset +{off}mm).', warn: 'Aviso: amplíe la longitud al menos a {min}mm (5x ancho de grieta).', key: 'Llave', fem: 'Plantilla' },
+    it: { copied: 'Copiato!', ok: 'Esito strutturale OK: farfalla {L}mm copre {x}x la crepa ({deg}°/lato, offset +{off}mm).', warn: 'Avviso: porta la lunghezza ad almeno {min}mm (5x larghezza crepa).', key: 'Farfalla', fem: 'Dima' },
+    ja: { copied: 'コピー済み', ok: '構造安全OK：全長{L}mm（割れ幅の{x}倍・片側{deg}°・斜辺オフセット+{off}mm）', warn: '長さ不足：割れ幅の5倍（最低{min}mm）以上に伸ばしてください。', key: 'チギリ', fem: '雌型開口' }
+  })[LANG] || { copied: 'Copied!', ok: 'Structural pass: {L}mm key spans {x}x crack width ({deg}°/side, mitered offset +{off}mm).', warn: 'Short span warning: increase bowtie length to at least {min}mm (5x crack width).', key: 'Key', fem: 'Female Cut' };
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy-target]');
+    if (!btn) return;
+    var el = document.getElementById(btn.getAttribute('data-copy-target'));
+    if (!el || !navigator.clipboard) return;
+    navigator.clipboard.writeText(el.textContent || el.value || '').then(function(){
+      var o = btn.textContent; btn.textContent = T.copied; setTimeout(function(){ btn.textContent = o; }, 1500);
+    }).catch(function(){});
+  });
+
+  function calc(){
+    var L = Math.max(40, Math.min(200, Number((document.getElementById('bt-len') || {}).value || 85)));
+    var slab = Math.max(18, Math.min(120, Number((document.getElementById('bt-slab') || {}).value || 45)));
+    var crack = Math.max(1, Math.min(35, Number((document.getElementById('bt-crack') || {}).value || 8)));
+    var ratio = Number((document.getElementById('bt-ratio') || {}).value || 7);
+    var kit = String((document.getElementById('bt-kit') || {}).value || '9.525|3.175').split('|');
+    var od = Number(kit[0]), bit = Number(kit[1]);
+    var offset = od === 0 ? 0 : (od - bit) / 2;
+    var endW = Math.max(crack * 2.2, L * 0.49);
+    var dropPerSide = (L / 2) / ratio;
+    var waistW = Math.max(10, endW - dropPerSide * 2);
+    var theta = Math.atan(1 / ratio);
+    var angleDeg = theta * (180 / Math.PI);
+    var secT = 1 / Math.cos(theta);
+    var tanT = 1 / ratio;
+    var recDepth = Math.min(slab * 0.48, Math.max(8, slab * 0.40));
+    var femL = L + offset * 2;
+    var femEndW = endW + offset * 2 * (secT + tanT);
+    var femWaistW = waistW + offset * 2 * secT;
+    var spanOk = L >= crack * 5;
+
+    var st = document.getElementById('bt-status');
+    if (st) {
+      st.className = spanOk ? 'ok-box' : 'warn-box';
+      st.textContent = spanOk
+        ? T.ok.replace('{L}', L.toFixed(0)).replace('{x}', (L / crack).toFixed(1)).replace('{deg}', angleDeg.toFixed(1)).replace('{off}', offset.toFixed(2))
+        : T.warn.replace('{min}', String(Math.ceil(crack * 5)));
+    }
+    var set = function(id, v){ var x = document.getElementById(id); if (x) x.textContent = v; };
+    set('bt-dims', endW.toFixed(1) + ' × ' + waistW.toFixed(1) + ' mm');
+    set('bt-depth', recDepth.toFixed(1) + ' mm');
+    set('bt-female', femL.toFixed(1) + ' × ' + femEndW.toFixed(1) + ' mm');
+    set('bt-plug', L.toFixed(1) + ' × ' + endW.toFixed(1) + ' mm');
+
+    var svg = document.getElementById('bt-svg');
+    if (svg) {
+      var sc = Math.min(265 / femL, 92 / femEndW);
+      var cx = 210, cy = 78;
+      var hl = (L / 2) * sc, he = (endW / 2) * sc, hw = (waistW / 2) * sc;
+      var fhl = (femL / 2) * sc, fhe = (femEndW / 2) * sc, fhw = (femWaistW / 2) * sc;
+      var pts = [[cx-hl,cy-he],[cx,cy-hw],[cx+hl,cy-he],[cx+hl,cy+he],[cx,cy+hw],[cx-hl,cy+he]].map(function(p){ return p[0].toFixed(1)+','+p[1].toFixed(1); }).join(' ');
+      var fpts = [[cx-fhl,cy-fhe],[cx,cy-fhw],[cx+fhl,cy-fhe],[cx+fhl,cy+fhe],[cx,cy+fhw],[cx-fhl,cy+fhe]].map(function(p){ return p[0].toFixed(1)+','+p[1].toFixed(1); }).join(' ');
+      svg.innerHTML =
+        '<rect x="' + (cx - fhl - 14).toFixed(1) + '" y="' + (cy - fhe - 12).toFixed(1) + '" width="' + ((fhl + 14) * 2).toFixed(1) + '" height="' + ((fhe + 12) * 2).toFixed(1) + '" rx="6" fill="none" stroke="#0F4C81" stroke-width="1.6"/>' +
+        (offset > 0 ? '<polygon points="' + fpts + '" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="4 3"/>' : '') +
+        '<polygon points="' + pts + '" fill="rgba(180,83,9,0.14)" stroke="#B45309" stroke-width="2.2"/>' +
+        '<line x1="28" y1="' + cy + '" x2="392" y2="' + cy + '" stroke="#64748B" stroke-width="1" stroke-dasharray="3 2"/>' +
+        '<line x1="' + cx + '" y1="12" x2="' + cx + '" y2="140" stroke="#64748B" stroke-width="1" stroke-dasharray="3 2"/>' +
+        '<text x="' + cx + '" y="149" text-anchor="middle" fill="#0F4C81" font-size="10.5" font-family="monospace" font-weight="700">1:' + ratio + ' · ' + T.key + ' ' + L.toFixed(0) + '×' + endW.toFixed(1) + 'mm · ' + T.fem + ' ' + femL.toFixed(1) + '×' + femEndW.toFixed(1) + 'mm</text>';
+    }
+    
+    return { L: L, endW: endW, waistW: waistW, slab: slab, crack: crack, ratio: ratio, angleDeg: angleDeg, recDepth: recDepth, od: od, bit: bit, offset: offset, femL: femL, femEndW: femEndW, femWaistW: femWaistW };
+  }
+
+  var svgBtn = document.getElementById('bt-dl-svg');
+  if (svgBtn) svgBtn.addEventListener('click', function(){
+    var s = calc();
+    var pw = s.femL + 50, ph = s.femEndW + 50, cx = pw / 2, cy = ph / 2;
+    var hl = s.L / 2, he = s.endW / 2, hw = s.waistW / 2;
+    var fhl = s.femL / 2, fhe = s.femEndW / 2, fhw = s.femWaistW / 2;
+    var pts = [[cx-hl,cy-he],[cx,cy-hw],[cx+hl,cy-he],[cx+hl,cy+he],[cx,cy+hw],[cx-hl,cy+he]].map(function(p){ return p[0].toFixed(2)+','+p[1].toFixed(2); }).join(' ');
+    var fpts = [[cx-fhl,cy-fhe],[cx,cy-fhw],[cx+fhl,cy-fhe],[cx+fhl,cy+fhe],[cx,cy+fhw],[cx-fhl,cy+fhe]].map(function(p){ return p[0].toFixed(2)+','+p[1].toFixed(2); }).join(' ');
+    var out = '<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="' + pw.toFixed(2) + 'mm" height="' + ph.toFixed(2) + 'mm" viewBox="0 0 ' + pw.toFixed(2) + ' ' + ph.toFixed(2) + '">\n' +
+      '  <rect x="0.5" y="0.5" width="' + (pw-1).toFixed(2) + '" height="' + (ph-1).toFixed(2) + '" rx="4" fill="none" stroke="#0F4C81" stroke-width="0.35"/>\n' +
+      (s.offset > 0 ? '  <polygon id="FEMALE_TEMPLATE_CUTOUT" points="' + fpts + '" fill="none" stroke="#DC2626" stroke-width="0.35"/>\n' : '') +
+      '  <polygon id="BOWTIE_KEY_1TO1" points="' + pts + '" fill="none" stroke="#059669" stroke-width="0.35"' + (s.offset > 0 ? ' stroke-dasharray="2 2"' : '') + '/>\n' +
+      '  <line x1="2" y1="' + cy.toFixed(2) + '" x2="' + (pw-2).toFixed(2) + '" y2="' + cy.toFixed(2) + '" stroke="#64748B" stroke-width="0.2" stroke-dasharray="2 2"/>\n' +
+      '  <line x1="' + cx.toFixed(2) + '" y1="2" x2="' + cx.toFixed(2) + '" y2="' + (ph-2).toFixed(2) + '" stroke="#64748B" stroke-width="0.2" stroke-dasharray="2 2"/>\n</svg>\n';
+    downloadBlob('open-woodworking-bowtie-' + Math.round(s.L) + 'x' + Math.round(s.endW) + 'mm-1to1.svg', out, 'image/svg+xml');
+  });
+
+  var dxfBtn = document.getElementById('bt-dl-dxf');
+  if (dxfBtn) dxfBtn.addEventListener('click', function(){
+    var s = calc();
+    var pw = s.femL + 50, ph = s.femEndW + 50, cx = pw / 2, cy = ph / 2;
+    var hl = s.L / 2, he = s.endW / 2, hw = s.waistW / 2;
+    var fhl = s.femL / 2, fhe = s.femEndW / 2, fhw = s.femWaistW / 2;
+    var pts = [[cx-hl,cy-he],[cx,cy-hw],[cx+hl,cy-he],[cx+hl,cy+he],[cx,cy+hw],[cx-hl,cy+he]];
+    var fpts = [[cx-fhl,cy-fhe],[cx,cy-fhw],[cx+fhl,cy-fhe],[cx+fhl,cy+fhe],[cx,cy+fhw],[cx-fhl,cy+fhe]];
+    var lines = [['OUTER_PLATE',0,0,pw,0],['OUTER_PLATE',pw,0,pw,ph],['OUTER_PLATE',pw,ph,0,ph],['OUTER_PLATE',0,ph,0,0]];
+    for (var i = 0; i < pts.length; i++) {
+      var a = pts[i], b = pts[(i + 1) % pts.length];
+      lines.push(['BOWTIE_KEY_1TO1', a[0], a[1], b[0], b[1]]);
+    }
+    if (s.offset > 0) {
+      for (var j = 0; j < fpts.length; j++) {
+        var fa = fpts[j], fb = fpts[(j + 1) % fpts.length];
+        lines.push(['FEMALE_TEMPLATE_CUTOUT', fa[0], fa[1], fb[0], fb[1]]);
+      }
+    }
+    downloadBlob('open-woodworking-bowtie-' + Math.round(s.L) + 'x' + Math.round(s.endW) + 'mm-1to1.dxf', buildDxf(lines, []), 'application/dxf');
+  });
+
+  var pdfBtn = document.getElementById('bt-dl-pdf');
+  if (pdfBtn) pdfBtn.addEventListener('click', function(){
+    var s = calc();
+    var maxW = Math.max(s.L, s.femL), maxH = Math.max(s.endW, s.femEndW);
+    // Auto A4 Landscape covers up to 260 x 122 mm at exact 100.0% 1:1 (so L=200mm NEVER clamps or distorts taper!)
+    var fitsPortrait = maxW <= 178 && maxH <= 185;
+    var fitsLandscape = maxW <= 260 && maxH <= 122;
+    var landscape = !fitsPortrait && (fitsLandscape || maxW > maxH);
+    var availW = landscape ? 260 : 178, availH = landscape ? 122 : 185;
+    var isTrue1to1 = maxW <= availW && maxH <= availH;
+    var scale = isTrue1to1 ? 1.0 : Math.min(availW / maxW, availH / maxH);
+    var scalePct = isTrue1to1 ? 100 : scale * 100;
+    var pdf = buildExactMmPdf(
+      isTrue1to1 ? 'Open Woodworking Toolkit - 1:1 Bowtie Key & Female Template Sheet' : 'Open Woodworking Toolkit - Bowtie Key & Template Sheet (SCALED ' + scalePct.toFixed(1) + '%)',
+      isTrue1to1 ? 'MIT Open Source | github.com/sk8833192-ship-it/router-bushing-offset-specs' : 'MIT Open Source | Scaled Preview - Use DXF/SVG for Exact 1:1',
+      [
+        'Bowtie Key 1:1: ' + s.L.toFixed(1) + ' x ' + s.endW.toFixed(1) + ' mm | Waist: ' + s.waistW.toFixed(1) + ' mm (1:' + s.ratio + ' Taper, ' + s.angleDeg.toFixed(1) + ' deg/side)',
+        'Recommended Inlay Depth: ' + s.recDepth.toFixed(1) + ' mm (for ' + s.slab.toFixed(0) + ' mm slab, ' + s.crack.toFixed(0) + ' mm crack)',
+        'Exact Mitered Female Cutout (Offset +' + s.offset.toFixed(2) + 'mm): ' + s.femL.toFixed(1) + ' x ' + s.femEndW.toFixed(1) + ' mm (Waist ' + s.femWaistW.toFixed(1) + ' mm)'
+      ],
+      function(MM, W, H, topY, drawBottom){
+        var cx = W / 2, cy = (topY + drawBottom) / 2;
+        var hl = (s.L / 2) * scale * MM, he = (s.endW / 2) * scale * MM, hw = (s.waistW / 2) * scale * MM;
+        var fhl = (s.femL / 2) * scale * MM, fhe = (s.femEndW / 2) * scale * MM, fhw = (s.femWaistW / 2) * scale * MM;
+        var ops = [];
+        if (s.offset > 0) {
+          ops.push('0.80 0.15 0.15 RG 1.2 w ' +
+            (cx - fhl).toFixed(2) + ' ' + (cy - fhe).toFixed(2) + ' m ' +
+            cx.toFixed(2) + ' ' + (cy - fhw).toFixed(2) + ' l ' +
+            (cx + fhl).toFixed(2) + ' ' + (cy - fhe).toFixed(2) + ' l ' +
+            (cx + fhl).toFixed(2) + ' ' + (cy + fhe).toFixed(2) + ' l ' +
+            cx.toFixed(2) + ' ' + (cy + fhw).toFixed(2) + ' l ' +
+            (cx - fhl).toFixed(2) + ' ' + (cy + fhe).toFixed(2) + ' l s');
+        }
+        ops.push('0.06 0.30 0.51 RG 1.1 w ' + (s.offset > 0 ? '[4 3] 0 d ' : '') +
+          (cx - hl).toFixed(2) + ' ' + (cy - he).toFixed(2) + ' m ' +
+          cx.toFixed(2) + ' ' + (cy - hw).toFixed(2) + ' l ' +
+          (cx + hl).toFixed(2) + ' ' + (cy - he).toFixed(2) + ' l ' +
+          (cx + hl).toFixed(2) + ' ' + (cy + he).toFixed(2) + ' l ' +
+          cx.toFixed(2) + ' ' + (cy + hw).toFixed(2) + ' l ' +
+          (cx - hl).toFixed(2) + ' ' + (cy + he).toFixed(2) + ' l s\n[] 0 d');
+        return ops.join('\n');
+      },
+      { landscape: landscape, scalePct: scalePct }
+    );
+    downloadBlob('open-woodworking-bowtie-' + Math.round(s.L) + 'x' + Math.round(s.endW) + 'mm-' + (isTrue1to1 ? '1to1' : 'scaled') + '.pdf', pdf, 'application/pdf');
+  });
+
+  ['bt-len','bt-slab','bt-crack','bt-ratio','bt-kit'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('change', calc); el.addEventListener('input', calc); }
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

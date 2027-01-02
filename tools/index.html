@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Router Guide Bushing &amp; Woodworking Geometry Toolkit (MIT License)</title>
+  <meta name="description" content="Five zero-login open-source woodworking geometry calculators with instant 1:1 SVG, AutoCAD R12 DXF, and A4 calibration PDF export." />
+  <style>
+    :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--border:#cbd5e1;--brand:#0f4c81;--warn-bg:#fef2f2;--warn-ink:#991b1b;--ok-bg:#ecfdf5;--ok-ink:#065f46}
+    *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    .wrap{max-width:980px;margin:0 auto;padding:20px 16px}.topbar{background:#0f172a;color:#e2e8f0;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    .topbar a{color:#93c5fd;text-decoration:none;font-weight:600}.nav-links{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 20px}
+    .nav-links a{padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600}
+    .nav-links a.active{background:var(--brand);color:#fff;border-color:var(--brand)}.tool-widget-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    @media(max-width:760px){.tool-widget-grid{grid-template-columns:1fr}}.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+    .field{margin-bottom:12px}.field label{display:block;font-size:13px;font-weight:600;margin-bottom:4px;color:#334155}
+    .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff}
+    .field-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.eyebrow{display:inline-block;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);font-weight:700}
+    .ok-box{background:var(--ok-bg);color:var(--ok-ink);border:1px solid #a7f3d0;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .warn-box{background:var(--warn-bg);color:var(--warn-ink);border:1px solid #fecaca;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .tool-kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.tool-kpi{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+    .tool-kpi span{display:block;font-size:11.5px;color:var(--muted)}.tool-kpi strong{font-size:15px;color:var(--ink)}
+    .btn-row{display:flex;gap:8px;flex-wrap:wrap}.btn{display:inline-block;padding:9px 13px;border-radius:8px;border:1px solid var(--border);background:#fff;color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;text-align:center}
+    .btn-ghost:hover{background:#f1f5f9}footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span><strong>Open Woodworking Geometry Toolkit</strong> · MIT Open Source · Zero Login</span>
+    <a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs" target="_blank" rel="noopener">GitHub Open Spec Dataset &rarr;</a>
+  </div>
+  <main class="wrap">
+    <span class="eyebrow">MIT Open Source Utility Suite · 100% Browser-Side</span>
+    <h1 style="margin:6px 0 8px;">Router Guide Bushing &amp; Template Geometry Calculators</h1>
+    <p style="color:var(--muted);max-width:740px;">Five standalone engineering calculators built for woodworkers, luthiers, and makerspaces. Compute imperial &amp; metric guide collar offsets, corner radius limits, structural bowtie proportions, guitar routing layouts, and exact-millimeter 1:1 printable PDF/DXF calibration sheets entirely offline in your browser.</p>
+    
+    <nav class="nav-links" aria-label="Open Woodworking Calculators">
+      <a href="index.html" class="active">Suite Home</a>
+      <a href="bushing-offset-calculator.html">Bushing Offset</a>
+      <a href="corner-radius-checker.html">Corner Radius</a>
+      <a href="bowtie-ratio-generator.html">Bowtie Ratios</a>
+      <a href="guitar-cavity-aligner.html">Guitar Cavities</a>
+      <a href="printable-template-exporter.html">1:1 Print &amp; DXF</a>
+    </nav>
+    <div class="tool-widget-grid">
+      <div class="card"><h2 style="margin-top:0;font-size:18px;">1. Guide Bushing Offset Calculator</h2><p style="color:var(--muted);font-size:14px;">Computes (Bushing OD - Bit Dia) / 2 for Porter-Cable 5/8&quot;, 1/2&quot;, 3/8&quot;, Festool 17/24/30mm, and Makita guides with 1:1 SVG/DXF/PDF export.</p><a class="btn" href="bushing-offset-calculator.html">Open Tool &rarr;</a></div>
+      <div class="card"><h2 style="margin-top:0;font-size:18px;">2. Corner Radius &amp; Collision Checker</h2><p style="color:var(--muted);font-size:14px;">Verifies minimum internal corner radius, radial bore clearance, and collar protrusion depth against plate thickness.</p><a class="btn" href="corner-radius-checker.html">Open Tool &rarr;</a></div>
+      <div class="card"><h2 style="margin-top:0;font-size:18px;">3. Bowtie / Butterfly Ratio Generator</h2><p style="color:var(--muted);font-size:14px;">Calculates 1:6, 1:7, and 1:8 structural dovetail proportions and exact mitered female/plug template clearances with 1:1 SVG/DXF/PDF export.</p><a class="btn" href="bowtie-ratio-generator.html">Open Tool &rarr;</a></div>
+      <div class="card"><h2 style="margin-top:0;font-size:18px;">4. Guitar Cavity &amp; Neck Pocket Aligner</h2><p style="color:var(--muted);font-size:14px;">Checks S-Style, T-Style, PAF-Style, P-90, JM-Style, J-Bass, P-Bass, and 55.6mm bolt-on neck pocket clearances with 1:1 SVG/DXF/PDF export.</p><a class="btn" href="guitar-cavity-aligner.html">Open Tool &rarr;</a></div>
+      <div class="card"><h2 style="margin-top:0;font-size:18px;">5. 1:1 Printable Paper &amp; DXF Exporter</h2><p style="color:var(--muted);font-size:14px;">Generates exact-millimeter A4 calibration PDFs (with 100.0mm ruler check bar), R12 DXF, and SVG sheets for pockets, circles, tapered handles, and 35mm hinges.</p><a class="btn" href="printable-template-exporter.html">Open Tool &rarr;</a></div>
+    </div>
+    <footer>Open MIT Utility · Open Engineering Dataset: <a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs/blob/main/specs.json" target="_blank" rel="noopener">GitHub CC-BY-4.0 Specs JSON</a> · Independent engineering tool with no brand affiliation.</footer>
+  </main>
+</body>
+</html>

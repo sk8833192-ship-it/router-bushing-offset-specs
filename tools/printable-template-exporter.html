@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>1:1 Calibrated Printable Paper Router Template &amp; AutoCAD DXF Exporter (Open MIT Utility)</title>
+  <meta name="description" content="Generate exact-millimeter 1:1 printable PDF paper test templates (with built-in 100.0mm scale check bar), AutoCAD R12 DXF files, and SVG drawings for rectangles, circles, tapered charcuterie handles, and 35mm hinges with 45mm screw holes." />
+  <style>
+    :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--border:#cbd5e1;--brand:#0f4c81;--warn-bg:#fef2f2;--warn-ink:#991b1b;--ok-bg:#ecfdf5;--ok-ink:#065f46}
+    *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    .wrap{max-width:980px;margin:0 auto;padding:20px 16px}.topbar{background:#0f172a;color:#e2e8f0;padding:10px 16px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+    .topbar a{color:#93c5fd;text-decoration:none;font-weight:600}.nav-links{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 20px}
+    .nav-links a{padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:600}
+    .nav-links a.active{background:var(--brand);color:#fff;border-color:var(--brand)}.tool-widget-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    @media(max-width:760px){.tool-widget-grid{grid-template-columns:1fr}}.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+    .field{margin-bottom:12px}.field label{display:block;font-size:13px;font-weight:600;margin-bottom:4px;color:#334155}
+    .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--border);border-radius:8px;font-size:14px;background:#fff}
+    .field-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.eyebrow{display:inline-block;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--brand);font-weight:700}
+    .ok-box{background:var(--ok-bg);color:var(--ok-ink);border:1px solid #a7f3d0;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .warn-box{background:var(--warn-bg);color:var(--warn-ink);border:1px solid #fecaca;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600}
+    .tool-kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.tool-kpi{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 10px}
+    .tool-kpi span{display:block;font-size:11.5px;color:var(--muted)}.tool-kpi strong{font-size:15px;color:var(--ink)}
+    .btn-row{display:flex;gap:8px;flex-wrap:wrap}.btn{display:inline-block;padding:9px 13px;border-radius:8px;border:1px solid var(--border);background:#fff;color:var(--ink);font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;text-align:center}
+    .btn-ghost:hover{background:#f1f5f9}footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span><strong>Open Woodworking Geometry Toolkit</strong> · MIT License</span><a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs" target="_blank" rel="noopener">GitHub Spec Dataset</a></div>
+  <main class="wrap">
+    <span class="eyebrow">Open MIT Engineering Utility · Zero Login</span>
+    <h1 style="margin:6px 0 8px;">1:1 Calibrated Printable Paper Router Template &amp; AutoCAD DXF Exporter</h1>
+    <p style="color:var(--muted);font-size:14.5px;">Generate exact-millimeter 1:1 printable PDF paper test templates (with built-in 100.0mm scale check bar), AutoCAD R12 DXF files, and SVG drawings for rectangles, circles, tapered charcuterie handles, and 35mm hinges with 45mm screw holes.</p>
+    
+    <nav class="nav-links" aria-label="Open Woodworking Calculators">
+      <a href="index.html">Suite Home</a>
+      <a href="bushing-offset-calculator.html">Bushing Offset</a>
+      <a href="corner-radius-checker.html">Corner Radius</a>
+      <a href="bowtie-ratio-generator.html">Bowtie Ratios</a>
+      <a href="guitar-cavity-aligner.html">Guitar Cavities</a>
+      <a href="printable-template-exporter.html" class="active">1:1 Print &amp; DXF</a>
+    </nav>
+    
+    <div class="tool-widget-grid">
+      <div class="card">
+        <h2 style="margin-top:0;font-size:20px;">1. Configure 1:1 Printable Shape</h2>
+        <div class="field">
+          <label for="pe-shape">Template Geometry</label>
+          <select id="pe-shape">
+            <option value="rect" selected>Rectangular Pocket / Valet Tray / Mortise</option>
+            <option value="circle">Circular Coaster / Dish / Clock Recess</option>
+            <option value="handle">Charcuterie / Serving Board Tapered Handle</option>
+            <option value="hinge35">35mm European Cabinet Cup Hinge + 45mm Screw Pattern</option>
+          </select>
+        </div>
+        <div class="field-grid-2">
+          <div class="field">
+            <label for="pe-w">Width or Diameter (mm)</label>
+            <input id="pe-w" type="number" min="20" max="175" step="1" value="130" />
+          </div>
+          <div class="field">
+            <label for="pe-h">Height / Length (mm)</label>
+            <input id="pe-h" type="number" min="20" max="175" step="1" value="80" />
+          </div>
+        </div>
+        <div class="field-grid-2">
+          <div class="field">
+            <label for="pe-off">Per-Side Bushing Offset (mm)</label>
+            <input id="pe-off" type="number" min="0" max="15" step="0.01" value="0" />
+          </div>
+          <div class="field">
+            <label for="pe-margin">Outer Border Margin (mm)</label>
+            <input id="pe-margin" type="number" min="15" max="45" step="1" value="25" />
+          </div>
+        </div>
+      </div>
+
+      <div class="card tool-result-card">
+        <span class="eyebrow">Exact 1:1 Calibration Output</span>
+        <div id="pe-status" class="ok-box" style="margin-top:6px;">Fits cleanly on A4 at 100% scale.</div>
+        <div class="tool-kpi-grid">
+          <div class="tool-kpi"><span>Cutout Opening</span><strong id="pe-cut">130.0 × 80.0 mm</strong></div>
+          <div class="tool-kpi"><span>Outer Plate Size</span><strong id="pe-plate">180.0 × 130.0 mm</strong></div>
+          <div class="tool-kpi"><span>DXF Units</span><strong>Millimeters (R12)</strong></div>
+          <div class="tool-kpi"><span>PDF Scale Bar</span><strong>100.0 mm Exact</strong></div>
+        </div>
+        <svg id="pe-svg" viewBox="0 0 420 155" role="img" aria-label="1:1 Printable template geometry preview" style="width:100%;height:auto;margin:12px 0;border:1px solid var(--border);border-radius:8px;background:var(--bg);"></svg>
+        <div class="btn-row" style="margin-bottom:10px;">
+          <button type="button" id="pe-dl-pdf" class="btn btn-ghost" style="flex:1;">Download 1:1 PDF</button>
+          <button type="button" id="pe-dl-dxf" class="btn btn-ghost" style="flex:1;">Download R12 DXF</button>
+          <button type="button" id="pe-dl-svg" class="btn btn-ghost" style="flex:1;">Download 1:1 SVG</button>
+        </div>
+        
+      </div>
+    </div>
+    <footer>MIT Open Source Engineering Utility · Open Dataset: <a href="https://github.com/sk8833192-ship-it/router-bushing-offset-specs/blob/main/specs.json" target="_blank" rel="noopener">GitHub CC-BY-4.0 specs.json</a> · Independent woodworking calculator.</footer>
+  </main>
+  <script>
+(function(){
+  try { if (new URLSearchParams(location.search || '').get('embed') === '1') document.body.classList.add('is-embed-mode'); } catch (e) {}
+  
+  
+  function downloadBlob(filename, content, mime){
+    try {
+      var blob = new Blob([content], { type: mime });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); }, 1500);
+    } catch (e) {}
+  }
+  function pdfEsc(s){
+    var clean = String(s || '')
+      .replace(/\u00d7/g, 'x')
+      .replace(/\u00b0/g, ' deg')
+      .replace(/\u00b1/g, '+/-')
+      .replace(/\u00d8|\u2300/g, 'Dia ')
+      .replace(/[\u2013\u2014]/g, '-')
+      .replace(/\u00b7/g, '|')
+      .replace(/\u2192/g, '->')
+      .replace(/[\u201c\u201d]/g, '"')
+      .replace(/[\u2018\u2019]/g, "'");
+    return clean.replace(/[\u0080-\uffff]/g, '').replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
+  }
+  function pdfCircleOp(cx, cy, r){
+    var k = 0.55228475 * r;
+    return (cx + r).toFixed(2) + ' ' + cy.toFixed(2) + ' m ' +
+      (cx + r).toFixed(2) + ' ' + (cy + k).toFixed(2) + ' ' + (cx + k).toFixed(2) + ' ' + (cy + r).toFixed(2) + ' ' + cx.toFixed(2) + ' ' + (cy + r).toFixed(2) + ' c ' +
+      (cx - k).toFixed(2) + ' ' + (cy + r).toFixed(2) + ' ' + (cx - r).toFixed(2) + ' ' + (cy + k).toFixed(2) + ' ' + (cx - r).toFixed(2) + ' ' + cy.toFixed(2) + ' c ' +
+      (cx - r).toFixed(2) + ' ' + (cy - k).toFixed(2) + ' ' + (cx - k).toFixed(2) + ' ' + (cy - r).toFixed(2) + ' ' + cx.toFixed(2) + ' ' + (cy - r).toFixed(2) + ' c ' +
+      (cx + k).toFixed(2) + ' ' + (cy - r).toFixed(2) + ' ' + (cx + r).toFixed(2) + ' ' + (cy - k).toFixed(2) + ' ' + (cx + r).toFixed(2) + ' ' + cy.toFixed(2) + ' c S';
+  }
+  function pdfRoundedRectOp(x, y, w, h, r){
+    var rr = Math.max(0, Math.min(r || 0, w / 2, h / 2));
+    if (rr < 0.25) return x.toFixed(2) + ' ' + y.toFixed(2) + ' ' + w.toFixed(2) + ' ' + h.toFixed(2) + ' re S';
+    var k = 0.55228475 * rr;
+    var x0 = x, y0 = y, x1 = x + w, y1 = y + h;
+    return [
+      (x0 + rr).toFixed(2) + ' ' + y0.toFixed(2) + ' m',
+      (x1 - rr).toFixed(2) + ' ' + y0.toFixed(2) + ' l',
+      (x1 - rr + k).toFixed(2) + ' ' + y0.toFixed(2) + ' ' + x1.toFixed(2) + ' ' + (y0 + rr - k).toFixed(2) + ' ' + x1.toFixed(2) + ' ' + (y0 + rr).toFixed(2) + ' c',
+      x1.toFixed(2) + ' ' + (y1 - rr).toFixed(2) + ' l',
+      x1.toFixed(2) + ' ' + (y1 - rr + k).toFixed(2) + ' ' + (x1 - rr + k).toFixed(2) + ' ' + y1.toFixed(2) + ' ' + (x1 - rr).toFixed(2) + ' ' + y1.toFixed(2) + ' c',
+      (x0 + rr).toFixed(2) + ' ' + y1.toFixed(2) + ' l',
+      (x0 + rr - k).toFixed(2) + ' ' + y1.toFixed(2) + ' ' + x0.toFixed(2) + ' ' + (y1 - rr + k).toFixed(2) + ' ' + x0.toFixed(2) + ' ' + (y1 - rr).toFixed(2) + ' c',
+      x0.toFixed(2) + ' ' + (y0 + rr).toFixed(2) + ' l',
+      x0.toFixed(2) + ' ' + (y0 + rr - k).toFixed(2) + ' ' + (x0 + rr - k).toFixed(2) + ' ' + y0.toFixed(2) + ' ' + (x0 + rr).toFixed(2) + ' ' + y0.toFixed(2) + ' c S'
+    ].join(' ');
+  }
+  function buildExactMmPdf(title, subtitle, lines, drawOps, opts){
+    opts = opts || {};
+    var MM = 2.83464567;
+    var landscape = !!opts.landscape;
+    var W = landscape ? 841.89 : 595.28;
+    var H = landscape ? 595.28 : 841.89;
+    var scalePct = typeof opts.scalePct === 'number' ? opts.scalePct : 100;
+    var safeTitle = pdfEsc(title);
+    var titleSize = safeTitle.length > 68 ? 11.0 : (safeTitle.length > 56 ? 12.2 : 13.5);
+    var ops = [];
+    ops.push('0.08 0.14 0.24 rg');
+    ops.push('BT /F2 ' + titleSize + ' Tf 40 ' + (H - 40).toFixed(2) + ' Td (' + safeTitle + ') Tj ET');
+    ops.push('0.35 0.38 0.44 rg');
+    ops.push('BT /F1 8.8 Tf 40 ' + (H - 54).toFixed(2) + ' Td (' + pdfEsc(subtitle) + ') Tj ET');
+    ops.push('0.10 0.10 0.10 RG 0.8 w 40 ' + (H - 63).toFixed(2) + ' m ' + (W - 40).toFixed(2) + ' ' + (H - 63).toFixed(2) + ' l S');
+    var y = H - 80;
+    for (var i = 0; i < lines.length; i++) {
+      ops.push('0.15 0.17 0.20 rg BT /F1 9 Tf 40 ' + y.toFixed(2) + ' Td (' + pdfEsc(lines[i]) + ') Tj ET');
+      y -= 13;
+    }
+    var barX = 40, barY = 56, barW = 100 * MM;
+    ops.push('0.05 0.05 0.05 RG 1.2 w ' + barX.toFixed(2) + ' ' + barY.toFixed(2) + ' ' + barW.toFixed(2) + ' 14 re S');
+    for (var t = 0; t <= 10; t++) {
+      var tx = barX + t * 10 * MM;
+      ops.push('0.05 0.05 0.05 RG 0.8 w ' + tx.toFixed(2) + ' ' + barY.toFixed(2) + ' m ' + tx.toFixed(2) + ' ' + (barY + (t % 5 === 0 ? 14 : 8)).toFixed(2) + ' l S');
+      ops.push('0.1 0.1 0.1 rg BT /F1 7.5 Tf ' + (tx - 4).toFixed(2) + ' ' + (barY - 11).toFixed(2) + ' Td (' + (t * 10) + (t === 10 ? 'mm' : '') + ') Tj ET');
+    }
+    var scaleBanner = scalePct === 100
+      ? '1:1 SCALE CHECK: Measure this box = EXACTLY 100.0 mm / 3.937 in. Print at 100% Actual Size.'
+      : 'SCALED PREVIEW (' + scalePct.toFixed(1) + '% UNIFORM SCALE): Exceeds single A4 1:1. Bar = 100.0mm true ruler; use DXF/SVG for 1:1.';
+    ops.push('0.1 0.1 0.1 rg BT /F2 8.2 Tf 40 ' + (barY + 20).toFixed(2) + ' Td (' + pdfEsc(scaleBanner) + ') Tj ET');
+    ops.push('0.45 0.48 0.52 rg BT /F1 7.2 Tf 40 24 Td (' + pdfEsc('MIT Open Source Geometry Sheet. Third-party router/instrument names indicate dimensional compatibility only.') + ') Tj ET');
+    var drawBottom = barY + 36;
+    if (typeof drawOps === 'function') {
+      var extra = drawOps(MM, W, H, y - 10, drawBottom);
+      if (extra) ops.push(extra);
+    }
+    var stream = ops.join('\n');
+    var objs = [
+      '1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n',
+      '2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n',
+      '3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + W.toFixed(2) + ' ' + H.toFixed(2) + '] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>\nendobj\n',
+      '4 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n',
+      '5 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>\nendobj\n',
+      '6 0 obj\n<< /Length ' + stream.length + ' >>\nstream\n' + stream + '\nendstream\nendobj\n'
+    ];
+    var pdf = '%PDF-1.4\n';
+    var offsets = [0];
+    for (var j = 0; j < objs.length; j++) { offsets.push(pdf.length); pdf += objs[j]; }
+    var xrefPos = pdf.length;
+    pdf += 'xref\n0 ' + (objs.length + 1) + '\n0000000000 65535 f \n';
+    for (var k = 1; k < offsets.length; k++) pdf += String(offsets[k]).padStart(10, '0') + ' 00000 n \n';
+    pdf += 'trailer\n<< /Size ' + (objs.length + 1) + ' /Root 1 0 R >>\nstartxref\n' + xrefPos + '\n%%EOF\n';
+    return pdf;
+  }
+  function buildDxf(lines, circles){
+    var out = ['0','SECTION','2','HEADER','9','$INSUNITS','70','4','0','ENDSEC','0','SECTION','2','ENTITIES'];
+    for (var i = 0; i < lines.length; i++) {
+      var g = lines[i];
+      out.push('0','LINE','8',g[0],'10',g[1].toFixed(3),'20',g[2].toFixed(3),'11',g[3].toFixed(3),'21',g[4].toFixed(3));
+    }
+    for (var j = 0; j < (circles || []).length; j++) {
+      var c = circles[j];
+      out.push('0','CIRCLE','8',c[0],'10',c[1].toFixed(3),'20',c[2].toFixed(3),'40',c[3].toFixed(3));
+    }
+    out.push('0','ENDSEC','0','EOF','');
+    return out.join('\n');
+  }
+
+  
+  function buildTaperedHandlePoints(cx, cy, L, H){
+    var neckH = Math.max(12, H * 0.62);
+    var rLeft = Math.min(neckH / 2, L * 0.18);
+    var rRight = Math.min(H / 2, L * 0.28);
+    var xLeft = cx - L / 2;
+    var xRight = cx + L / 2;
+    var xNeckEnd = xLeft + L * 0.34;
+    var xGripStart = xRight - rRight;
+    var pts = [];
+    // Left rounded end (neck side, from bottom to top via left arc)
+    var stepsL = 8;
+    for (var i = 0; i <= stepsL; i++) {
+      var a = Math.PI / 2 + (Math.PI * i) / stepsL;
+      pts.push([xLeft + rLeft + Math.cos(a) * rLeft, cy + Math.sin(a) * (neckH / 2)]);
+    }
+    // Bottom taper from neck to grip
+    pts.push([xNeckEnd, cy - neckH / 2]);
+    // Right rounded grip end (bottom to top via right arc)
+    var stepsR = 12;
+    for (var j = 0; j <= stepsR; j++) {
+      var b = -Math.PI / 2 + (Math.PI * j) / stepsR;
+      pts.push([xGripStart + Math.cos(b) * rRight, cy + Math.sin(b) * (H / 2)]);
+    }
+    // Top taper back to neck
+    pts.push([xNeckEnd, cy + neckH / 2]);
+    return pts;
+  }
+
+  var LANG = (typeof document !== 'undefined' && document.documentElement && document.documentElement.lang || 'en').slice(0, 2);
+  var T = ({
+    en: { copied: 'Copied!', port: 'Portrait', land: 'Landscape', ok: '1:1 A4 Ready ({ori}): Cutout {cw} × {ch}mm prints exact 1:1 with 100.0mm ruler bar.', warn: 'Large geometry: DXF/SVG remain exact 1:1 mm; PDF exports as a labeled scaled preview.', svg: '1:1 Vector Preview · Plate {pw}×{ph}mm' },
+    de: { copied: 'Kopiert!', port: 'Hochformat', land: 'Querformat', ok: '1:1 A4 bereit ({ori}): Ausschnitt {cw} × {ch}mm druckt exakt 1:1 mit 100,0mm Prüfbalken.', warn: 'Große Kontur: DXF/SVG bleiben exakt 1:1 mm; PDF exportiert skaliert mit Hinweis.', svg: '1:1 Vektorvorschau · Platte {pw}×{ph}mm' },
+    fr: { copied: 'Copié !', port: 'Portrait', land: 'Paysage', ok: 'A4 1:1 prêt ({ori}) : découpe {cw} × {ch}mm à l\'échelle exacte avec barre 100,0mm.', warn: 'Grande géométrie : DXF/SVG restent 1:1 mm exacts ; PDF exporté en aperçu réduit.', svg: 'Aperçu 1:1 · Plaque {pw}×{ph}mm' },
+    es: { copied: '¡Copiado!', port: 'Vertical', land: 'Horizontal', ok: 'A4 1:1 listo ({ori}): corte {cw} × {ch}mm a escala real con barra de 100,0mm.', warn: 'Geometría grande: DXF/SVG mantienen 1:1 mm exactos; el PDF se escala con aviso.', svg: 'Vista previa 1:1 · Placa {pw}×{ph}mm' },
+    it: { copied: 'Copiato!', port: 'Verticale', land: 'Orizzontale', ok: 'A4 1:1 pronto ({ori}): apertura {cw} × {ch}mm in scala reale con barra 100,0mm.', warn: 'Sagoma grande: DXF/SVG restano 1:1 mm esatti; il PDF esce in anteprima scalata.', svg: 'Anteprima 1:1 · Lastra {pw}×{ph}mm' },
+    ja: { copied: 'コピー済み', port: '縦向き', land: '横向き', ok: 'A4 1:1実寸対応（{ori}）：開口 {cw} × {ch}mm（100.0mm確認バー付）', warn: '大型寸法：DXF/SVGは厳密1:1mm出力・PDFは倍率明記の縮小プレビューになります。', svg: '1:1 ベクター図 · 板外寸 {pw}×{ph}mm' }
+  })[LANG] || { copied: 'Copied!', port: 'Portrait', land: 'Landscape', ok: '1:1 A4 Ready ({ori}): Cutout {cw} × {ch}mm prints exact 1:1 with 100.0mm ruler bar.', warn: 'Large geometry: DXF/SVG remain exact 1:1 mm; PDF exports as a labeled scaled preview.', svg: '1:1 Vector Preview · Plate {pw}×{ph}mm' };
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy-target]');
+    if (!btn) return;
+    var el = document.getElementById(btn.getAttribute('data-copy-target'));
+    if (!el || !navigator.clipboard) return;
+    navigator.clipboard.writeText(el.textContent || el.value || '').then(function(){
+      var o = btn.textContent; btn.textContent = T.copied; setTimeout(function(){ btn.textContent = o; }, 1500);
+    }).catch(function(){});
+  });
+
+  function calc(){
+    var shape = (document.getElementById('pe-shape') || {}).value || 'rect';
+    var w = Math.max(20, Math.min(175, Number((document.getElementById('pe-w') || {}).value || 130)));
+    var h = Math.max(20, Math.min(175, Number((document.getElementById('pe-h') || {}).value || 80)));
+    var off = Math.max(0, Math.min(15, Number((document.getElementById('pe-off') || {}).value || 0)));
+    var m = Math.max(15, Math.min(45, Number((document.getElementById('pe-margin') || {}).value || 25)));
+    if (shape === 'hinge35') { w = 35; h = 35; }
+    if (shape === 'circle') { h = w; }
+    var cw = w + off * 2, ch = h + off * 2;
+    var pw = cw + m * 2, ph = ch + m * 2;
+    var fitsPortrait = cw <= 178 && ch <= 185;
+    var fitsLandscape = cw <= 260 && ch <= 122;
+    var fitsA4True1to1 = fitsPortrait || fitsLandscape;
+
+    var st = document.getElementById('pe-status');
+    if (st) {
+      st.className = fitsA4True1to1 ? 'ok-box' : 'warn-box';
+      st.textContent = fitsA4True1to1
+        ? T.ok.replace('{ori}', fitsPortrait ? T.port : T.land).replace('{cw}', cw.toFixed(1)).replace('{ch}', ch.toFixed(1))
+        : T.warn;
+    }
+    var set = function(id, v){ var x = document.getElementById(id); if (x) x.textContent = v; };
+    set('pe-cut', shape === 'circle' || shape === 'hinge35' ? 'Ø ' + cw.toFixed(1) + ' mm' : cw.toFixed(1) + ' × ' + ch.toFixed(1) + ' mm');
+    set('pe-plate', pw.toFixed(1) + ' × ' + ph.toFixed(1) + ' mm');
+
+    var svg = document.getElementById('pe-svg');
+    if (svg) {
+      var sc = Math.min(280 / pw, 108 / ph);
+      var cx = 210, cy = 76;
+      var ows = pw * sc, ohs = ph * sc, cws = cw * sc, chs = ch * sc;
+      var inner = '';
+      if (shape === 'circle' || shape === 'hinge35') {
+        inner = '<circle cx="' + cx + '" cy="' + cy + '" r="' + (cws / 2).toFixed(1) + '" fill="rgba(180,83,9,0.12)" stroke="#B45309" stroke-width="2"/>';
+        if (shape === 'hinge35') {
+          var sx = 22.5 * sc, sy = 9.5 * sc;
+          inner += '<circle cx="' + (cx - sx).toFixed(1) + '" cy="' + (cy + sy).toFixed(1) + '" r="3" fill="#0F4C81"/><circle cx="' + (cx + sx).toFixed(1) + '" cy="' + (cy + sy).toFixed(1) + '" r="3" fill="#0F4C81"/>';
+        }
+      } else if (shape === 'handle') {
+        var hPts = buildTaperedHandlePoints(cx, cy, cws, chs).map(function(pt){ return pt[0].toFixed(1) + ',' + pt[1].toFixed(1); }).join(' ');
+        inner = '<polygon points="' + hPts + '" fill="rgba(180,83,9,0.12)" stroke="#B45309" stroke-width="2"/>';
+      } else {
+        inner = '<rect x="' + (cx - cws/2).toFixed(1) + '" y="' + (cy - chs/2).toFixed(1) + '" width="' + cws.toFixed(1) + '" height="' + chs.toFixed(1) + '" rx="6" fill="rgba(180,83,9,0.12)" stroke="#B45309" stroke-width="2"/>';
+      }
+      svg.innerHTML =
+        '<rect x="' + (cx - ows/2).toFixed(1) + '" y="' + (cy - ohs/2).toFixed(1) + '" width="' + ows.toFixed(1) + '" height="' + ohs.toFixed(1) + '" rx="5" fill="none" stroke="#0F4C81" stroke-width="1.8"/>' +
+        inner +
+        '<line x1="25" y1="' + cy + '" x2="395" y2="' + cy + '" stroke="#64748B" stroke-width="1" stroke-dasharray="4 2"/>' +
+        '<line x1="' + cx + '" y1="10" x2="' + cx + '" y2="142" stroke="#64748B" stroke-width="1" stroke-dasharray="4 2"/>' +
+        '<text x="' + cx + '" y="149" text-anchor="middle" fill="#0F4C81" font-size="10.5" font-family="monospace" font-weight="700">' + T.svg.replace('{pw}', pw.toFixed(0)).replace('{ph}', ph.toFixed(0)) + '</text>';
+    }
+    
+    return { shape: shape, w: w, h: h, off: off, m: m, cw: cw, ch: ch, pw: pw, ph: ph };
+  }
+
+  var svgBtn = document.getElementById('pe-dl-svg');
+  if (svgBtn) svgBtn.addEventListener('click', function(){
+    var s = calc();
+    var cx = s.pw / 2, cy = s.ph / 2;
+    var inner = '';
+    if (s.shape === 'circle' || s.shape === 'hinge35') {
+      inner = '  <circle id="TEMPLATE_CUTOUT" cx="' + cx.toFixed(2) + '" cy="' + cy.toFixed(2) + '" r="' + (s.cw/2).toFixed(2) + '" fill="none" stroke="#DC2626" stroke-width="0.35"/>\n';
+      if (s.shape === 'hinge35') {
+        inner += '  <circle id="SCREW_A" cx="' + (cx - 22.5).toFixed(2) + '" cy="' + (cy + 9.5).toFixed(2) + '" r="1.50" fill="none" stroke="#0F4C81" stroke-width="0.35"/>\n';
+        inner += '  <circle id="SCREW_B" cx="' + (cx + 22.5).toFixed(2) + '" cy="' + (cy + 9.5).toFixed(2) + '" r="1.50" fill="none" stroke="#0F4C81" stroke-width="0.35"/>\n';
+      }
+    } else if (s.shape === 'handle') {
+      var hPts = buildTaperedHandlePoints(cx, cy, s.cw, s.ch).map(function(pt){ return pt[0].toFixed(2) + ',' + pt[1].toFixed(2); }).join(' ');
+      inner = '  <polygon id="TAPERED_HANDLE_CUTOUT" points="' + hPts + '" fill="none" stroke="#DC2626" stroke-width="0.35"/>\n';
+    } else {
+      inner = '  <rect id="TEMPLATE_CUTOUT" x="' + s.m.toFixed(2) + '" y="' + s.m.toFixed(2) + '" width="' + s.cw.toFixed(2) + '" height="' + s.ch.toFixed(2) + '" rx="4" fill="none" stroke="#DC2626" stroke-width="0.35"/>\n';
+    }
+    var out = '<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="' + s.pw.toFixed(2) + 'mm" height="' + s.ph.toFixed(2) + 'mm" viewBox="0 0 ' + s.pw.toFixed(2) + ' ' + s.ph.toFixed(2) + '">\n' +
+      '  <rect x="0.5" y="0.5" width="' + (s.pw-1).toFixed(2) + '" height="' + (s.ph-1).toFixed(2) + '" rx="4" fill="none" stroke="#0F4C81" stroke-width="0.35"/>\n' +
+      inner +
+      '  <line x1="2" y1="' + cy.toFixed(2) + '" x2="' + (s.pw-2).toFixed(2) + '" y2="' + cy.toFixed(2) + '" stroke="#64748B" stroke-width="0.2" stroke-dasharray="3 2"/>\n' +
+      '  <line x1="' + cx.toFixed(2) + '" y1="2" x2="' + cx.toFixed(2) + '" y2="' + (s.ph-2).toFixed(2) + '" stroke="#64748B" stroke-width="0.2" stroke-dasharray="3 2"/>\n</svg>\n';
+    downloadBlob('open-woodworking-1to1-' + s.shape + '-' + Math.round(s.cw) + 'x' + Math.round(s.ch) + 'mm.svg', out, 'image/svg+xml');
+  });
+
+  var dxfBtn = document.getElementById('pe-dl-dxf');
+  if (dxfBtn) dxfBtn.addEventListener('click', function(){
+    var s = calc();
+    var cx = s.pw / 2, cy = s.ph / 2;
+    var lines = [['OUTER_PLATE',0,0,s.pw,0],['OUTER_PLATE',s.pw,0,s.pw,s.ph],['OUTER_PLATE',s.pw,s.ph,0,s.ph],['OUTER_PLATE',0,s.ph,0,0],['CENTERLINE',0,cy,s.pw,cy],['CENTERLINE',cx,0,cx,s.ph]];
+    var circles = [];
+    if (s.shape === 'circle' || s.shape === 'hinge35') {
+      circles.push(['TEMPLATE_CUTOUT', cx, cy, s.cw/2]);
+      if (s.shape === 'hinge35') {
+        circles.push(['SCREW_A', cx - 22.5, cy + 9.5, 1.5], ['SCREW_B', cx + 22.5, cy + 9.5, 1.5]);
+      }
+    } else if (s.shape === 'handle') {
+      var hPts = buildTaperedHandlePoints(cx, cy, s.cw, s.ch);
+      for (var i = 0; i < hPts.length; i++) {
+        var a = hPts[i], b = hPts[(i + 1) % hPts.length];
+        lines.push(['TEMPLATE_CUTOUT', a[0], a[1], b[0], b[1]]);
+      }
+    } else {
+      lines.push(['TEMPLATE_CUTOUT',s.m,s.m,s.m+s.cw,s.m],['TEMPLATE_CUTOUT',s.m+s.cw,s.m,s.m+s.cw,s.m+s.ch],['TEMPLATE_CUTOUT',s.m+s.cw,s.m+s.ch,s.m,s.m+s.ch],['TEMPLATE_CUTOUT',s.m,s.m+s.ch,s.m,s.m]);
+    }
+    downloadBlob('open-woodworking-1to1-' + s.shape + '-' + Math.round(s.cw) + 'x' + Math.round(s.ch) + 'mm.dxf', buildDxf(lines, circles), 'application/dxf');
+  });
+
+  var pdfBtn = document.getElementById('pe-dl-pdf');
+  if (pdfBtn) pdfBtn.addEventListener('click', function(){
+    var s = calc();
+    // True 1:1 Portrait (178 x 185mm) or Landscape (260 x 122mm) — NEVER silently clamp!
+    var fitsPortrait = s.cw <= 178 && s.ch <= 185;
+    var fitsLandscape = s.cw <= 260 && s.ch <= 122;
+    var landscape = !fitsPortrait && (fitsLandscape || s.cw > s.ch);
+    var availW = landscape ? 260 : 178, availH = landscape ? 122 : 185;
+    var isTrue1to1 = s.cw <= availW && s.ch <= availH;
+    var scale = isTrue1to1 ? 1.0 : Math.min(availW / s.cw, availH / s.ch);
+    var scalePct = isTrue1to1 ? 100 : scale * 100;
+    var pdf = buildExactMmPdf(
+      (isTrue1to1 ? 'Open Woodworking Toolkit - 1:1 Printable Calibration Sheet' : 'Open Woodworking Toolkit - Printable Calibration Sheet') + ' (' + s.shape.toUpperCase() + ')' + (isTrue1to1 ? '' : ' SCALED ' + scalePct.toFixed(1) + '%'),
+      isTrue1to1 ? 'MIT Open Source | github.com/sk8833192-ship-it/router-bushing-offset-specs' : 'MIT Open Source | Scaled Preview - Use DXF/SVG for Exact 1:1',
+      [
+        'Geometry: ' + s.shape + ' | Cutout: ' + s.cw.toFixed(1) + ' x ' + s.ch.toFixed(1) + ' mm (Offset +' + s.off.toFixed(2) + 'mm/side)',
+        'Outer Plate Reference: ' + s.pw.toFixed(1) + ' x ' + s.ph.toFixed(1) + ' mm (Margin ' + s.m.toFixed(0) + ' mm)' + (s.shape === 'hinge35' ? ' | 45mm Screw Pattern (+/-22.5mm, +9.5mm)' : '')
+      ],
+      function(MM, W, H, topY, drawBottom){
+        var cx = W / 2, cy = (topY + drawBottom) / 2;
+        if (s.shape === 'circle' || s.shape === 'hinge35') {
+          var r = (s.cw / 2) * scale * MM;
+          var ops = ['0.80 0.15 0.15 RG 1.2 w ' + pdfCircleOp(cx, cy, r)];
+          if (s.shape === 'hinge35') {
+            var sx = 22.5 * scale * MM, sy = 9.5 * scale * MM, sr = 1.5 * scale * MM;
+            ops.push('0.06 0.30 0.51 RG 1.0 w ' + pdfCircleOp(cx - sx, cy + sy, sr));
+            ops.push('0.06 0.30 0.51 RG 1.0 w ' + pdfCircleOp(cx + sx, cy + sy, sr));
+          }
+          return ops.join('\n');
+        }
+        if (s.shape === 'handle') {
+          var hPts = buildTaperedHandlePoints(cx, cy, s.cw * scale * MM, s.ch * scale * MM);
+          var pathOps = ['0.80 0.15 0.15 RG 1.2 w ' + hPts[0][0].toFixed(2) + ' ' + hPts[0][1].toFixed(2) + ' m'];
+          for (var i = 1; i < hPts.length; i++) {
+            pathOps.push(hPts[i][0].toFixed(2) + ' ' + hPts[i][1].toFixed(2) + ' l');
+          }
+          pathOps.push('s');
+          return pathOps.join(' ');
+        }
+        var dw = s.cw * scale * MM, dh = s.ch * scale * MM;
+        return '0.80 0.15 0.15 RG 1.2 w ' + (cx - dw/2).toFixed(2) + ' ' + (cy - dh/2).toFixed(2) + ' ' + dw.toFixed(2) + ' ' + dh.toFixed(2) + ' re S';
+      },
+      { landscape: landscape, scalePct: scalePct }
+    );
+    downloadBlob('open-woodworking-' + (isTrue1to1 ? '1to1' : 'scaled') + '-' + s.shape + '-' + Math.round(s.cw) + 'x' + Math.round(s.ch) + 'mm.pdf', pdf, 'application/pdf');
+  });
+
+  ['pe-shape','pe-w','pe-h','pe-off','pe-margin'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) { el.addEventListener('change', calc); el.addEventListener('input', calc); }
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
