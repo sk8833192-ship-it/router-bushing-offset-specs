@@ -1,0 +1,649 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "schemaVersion": "1.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updatedAt": "2027-01-02",
+  "brand": {
+    "name": "RouterJigLab",
+    "url": "https://acrylicjig.com",
+    "tagline": "Precision 8mm Cast Acrylic Woodworking & Luthier Router Templates",
+    "email": "hello@acrylicjig.com",
+    "sameAs": [
+      "https://github.com/sk8833192-ship-it/router-bushing-offset-specs",
+      "https://github.com/sk8833192-ship-it/router-bushing-offset-specs/blob/main/docs/compatibility-matrix.md",
+      "https://github.com/sk8833192-ship-it/router-bushing-offset-specs/blob/main/docs/embed-integration.md",
+      "https://github.com/sk8833192-ship-it/router-bushing-offset-specs/releases/tag/v1.0.0",
+      "https://sk8833192-ship-it.github.io/router-bushing-offset-specs/",
+      "https://sk8833192-ship-it.github.io/router-bushing-offset-specs/embed-demo.html",
+      "https://sk8833192-ship-it.github.io/router-bushing-offset-specs/spec-sheet.html",
+      "https://gist.github.com/sk8833192-ship-it/0d9dc40bf3f3c0da575fb8481f9efb6f",
+      "https://gist.github.com/sk8833192-ship-it/6017ec2580ba57a08bc400b11a6d64a7",
+      "https://devhunt.org/tool/router-guide-bushing-offset-calculator",
+      "https://www.uneed.best/tool/routerjiglab",
+      "https://www.sideprojectors.com/project/132068",
+      "https://www.comingup.io/p/routerjiglab-bushing-offset-calculator",
+      "https://www.libhunt.com/r/router-bushing-offset-specs",
+      "https://viberank.dev/apps/RouterJigLab%20Offset%20Calc",
+      "https://shipyardhq.dev/products/routerjiglab-guide-bushing-offset-calculator"
+    ]
+  },
+  "languages": [
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "ja"
+  ],
+  "ddpCountries": [
+    "US",
+    "CA",
+    "GB",
+    "AU",
+    "NZ",
+    "SG",
+    "DE",
+    "FR",
+    "ES",
+    "IT",
+    "JP"
+  ],
+  "pricingTiersUsd": [
+    {
+      "sku": "routerjiglab-single-8mm",
+      "id": "single-8mm",
+      "label": "Single Custom 8mm Cast Acrylic Template (Up to 300×200mm)",
+      "priceUsd": 69,
+      "ddpShippingIncluded": true,
+      "preAuthHoldHours": 72
+    },
+    {
+      "sku": "routerjiglab-pro-3pack",
+      "id": "pro-3pack",
+      "label": "Matched 3-Piece Workshop Template Set (8mm Cast Acrylic)",
+      "priceUsd": 109,
+      "ddpShippingIncluded": true,
+      "preAuthHoldHours": 72
+    },
+    {
+      "sku": "routerjiglab-heavy-10mm",
+      "id": "heavy-10mm",
+      "label": "Heavy 10mm Luthier / Production Jig Set (Up to 450×300mm)",
+      "priceUsd": 159,
+      "ddpShippingIncluded": true,
+      "preAuthHoldHours": 72
+    }
+  ],
+  "verifiedSpecifications": [
+    {
+      "parameter": "Sheet Material",
+      "value": "Virgin optical cell-cast PMMA (8mm standard or 10mm heavy luthier; zero low-melt 5/6mm extruded)"
+    },
+    {
+      "parameter": "Bearing Heat & Wall Height",
+      "value": "Zero friction-melt at 20k–24k RPM bearings; 8–10mm walls give 60–100% deeper registration than 5mm jigs"
+    },
+    {
+      "parameter": "Alignment Sightlines",
+      "value": "Underside laser crosshairs & mm ruler ($0) sit flush on grain for zero parallax"
+    },
+    {
+      "parameter": "Guide-Bushing Offset Math",
+      "value": "Auto (Bushing OD − Bit) ÷ 2 math (5/8\" + 1/4\" = +4.76mm/side, +9.53mm overall) + collision & radius guard"
+    },
+    {
+      "parameter": "Cut Tolerance & Edges",
+      "value": "±0.15mm laser kerf-compensated vertical walls, flame-smooth bearing track"
+    },
+    {
+      "parameter": "Supported Geometries",
+      "value": "Bowties (+$19 matched positive plug), guitar pickup/neck pockets, circles/ovals, custom 1:1 SVG/DXF"
+    },
+    {
+      "parameter": "Protective Masking",
+      "value": "Laser-cut and shipped flat with original dual-side mill kraft paper intact on both faces to prevent transit and bench scratches"
+    },
+    {
+      "parameter": "Lead Time & Shipping",
+      "value": "10–15 business days workshop crafting + 7–10 days tracked DDP delivery (import duties & taxes pre-paid)"
+    }
+  ],
+  "comparisonMatrix": {
+    "heading": "8mm Virgin Cell-Cast PMMA vs. Mass-Market Thin Templates",
+    "ourCol": "RouterJigLab 8mm / 10mm Cell-Cast",
+    "altCol": "Generic 3–6mm Extruded / MDF",
+    "rows": [
+      [
+        "Acrylic Grade & Melt Point",
+        "Virgin cell-cast PMMA (~160°C Vicat; resists 22,000 RPM flush-trim bearings)",
+        "Extruded sheet (~105°C) smears, gums bearings & chips under heat"
+      ],
+      [
+        "Plate Rigidity & Thickness",
+        "8.0mm standard / 10.0mm luthier (±0.15mm dimensional cut)",
+        "3–6mm flexes over deep pockets; thin walls chatter under plunge loads"
+      ],
+      [
+        "Offset & Alignment Accuracy",
+        "Exact (OD - Bit)/2 compensation + free underside anti-parallax crosshairs",
+        "Generic stock cavities force manual math & top-surface parallax error"
+      ],
+      [
+        "Matched Positive Inlay Plug",
+        "Optional +$19 kerf-matched plug cut from the same sheet batch",
+        "Rarely offered; buyers hand-sand mismatched inlays"
+      ],
+      [
+        "All-In DDP Delivery",
+        "$69 single / $109 3-pack / $159 10mm (duties & tracked DDP included)",
+        "Plus brokerage fees or $18–$35 international courier surcharges"
+      ]
+    ]
+  },
+  "honestEngineeringLimits": {
+    "heading": "Physical Limits & When Not to Order",
+    "points": [
+      "Minimum internal corner radius is governed by your router bit radius (a 1/4\" bit always leaves an R3.175mm minimum corner unless squared by chisel).",
+      "Our online studio covers plates up to 300×200mm (8mm) and 450×300mm (10mm); oversized CNC bed fixtures over 450mm require a custom workshop quote via /contact.html.",
+      "Cast acrylic is engineered for handheld/table router guide bushings and ball-bearing flush-trim bits — never run unguarded carbide directly into the template edge without a bearing or bushing."
+    ]
+  },
+  "factLayeredEvidence": {
+    "verifiedEvidence": [
+      "Material stock: Virgin cell-cast PMMA sheet in 8.0mm and 10.0mm nominal thickness (optical clarity >92% light transmission).",
+      "Scratch protection: Every 8.0mm and 10.0mm template is laser-cut and shipped flat with original dual-side mill kraft protective masking intact, peeling clean to >92% optical clarity at your bench.",
+      "Dimensional cutting tolerance target verified with calibrated digital calipers prior to dispatch: ±0.15mm on perimeter and cavity geometry.",
+      "Guide bushing offset equation implemented in our live client-side calculator and studio geometry engine: offset = (bushing_od_mm - bit_diameter_mm) / 2.",
+      "Standard 5/8\" (15.875mm) Porter-Cable style bushing paired with a 1/4\" (6.35mm) straight spiral bit yields +4.763mm per side (+9.525mm total cavity enlargement)."
+    ],
+    "designTargets": [
+      "8.0mm thickness prevents bearing ride-over on standard flush-trim bits while allowing deep bushing collars to seat squarely.",
+      "10.0mm heavy-duty stock targets high-torque guitar neck-pocket and deep mortise routing.",
+      "Underside laser-etched centerlines eliminate visual parallax when aligning over walnut grain checks or pencil reference lines."
+    ],
+    "practicalRecommendations": [
+      "Keep flush-trim router RPM between 16,000–20,000 RPM with shallow 3–5mm passes to keep bearing temperature cool.",
+      "Use double-sided woodworking turner tape or low-profile hold-down clamps; remove protective paper masking only after clamping verification.",
+      "For bowtie or monogram contrast inlays, order the matched positive plug (+$19) alongside the female cavity template so both share identical bit/bushing compensation."
+    ]
+  },
+  "freeTools": [
+    {
+      "title": "Free Router Guide Bushing Offset & Kerf Calculator (Imperial & Metric)",
+      "url": "https://acrylicjig.com/tools/bushing-offset-calculator.html",
+      "embedUrl": "https://acrylicjig.com/tools/bushing-offset-calculator?embed=1",
+      "referenceChartPng": "https://acrylicjig.com/assets/spec-chart.png",
+      "referenceChartSvg": "https://acrylicjig.com/assets/spec-chart.svg"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "8mm-cast-acrylic-router-templates",
+      "title": "8mm & 10mm Virgin Cell-Cast Acrylic Router Templates (vs 5mm Extruded)",
+      "url": "https://acrylicjig.com/custom/8mm-cast-acrylic-router-templates.html",
+      "specs": [
+        {
+          "key": "Virgin Sheet Material",
+          "value": "8mm standard or 10mm heavy cell-cast PMMA (zero recycled or 5mm/6mm extruded acrylic)"
+        },
+        {
+          "key": "Bearing Friction & Heat",
+          "value": "Resists softening & gumming at 20,000–24,000 RPM flush-trim bearing contact"
+        },
+        {
+          "key": "Bearing Wall Engagement",
+          "value": "8.00mm / 10.00mm vertical edge (+60% to +100% taller than 5mm / 0.20\" stock plates)"
+        },
+        {
+          "key": "Alignment Sightlines",
+          "value": "Underside laser-etched crosshairs & mm ruler (included free, zero parallax)"
+        },
+        {
+          "key": "Tolerance & Footprint",
+          "value": "±0.15mm kerf-compensated · up to 300×200mm (8mm) or 450×300mm (10mm)"
+        },
+        {
+          "key": "Craft & Delivery",
+          "value": "10–15 business days workshop crafting + 7–10 days tracked DDP (duties included)"
+        }
+      ]
+    },
+    {
+      "slug": "porter-cable-5-8-bushing-router-jig",
+      "title": "5/8\" (15.88mm) Porter-Cable Guide Bushing Offset Calculator & Templates (+4.76mm)",
+      "url": "https://acrylicjig.com/custom/porter-cable-5-8-bushing-router-jig.html",
+      "specs": [
+        {
+          "key": "Guide Bushing OD",
+          "value": "5/8\" (15.88mm) standard Porter-Cable brass collar (typical bore ID ~17/32\" / 13.5mm)"
+        },
+        {
+          "key": "With 1/4\" (6.35mm) Spiral Bit",
+          "value": "+4.76mm (+3/16\") per side · +9.53mm (+3/8\") overall length & width"
+        },
+        {
+          "key": "With 3/8\" (9.53mm) Straight Bit",
+          "value": "+3.18mm (+1/8\") per side · +6.35mm (+1/4\") overall"
+        },
+        {
+          "key": "With 1/8\" (3.18mm) Detail Bit",
+          "value": "+6.35mm (+1/4\") per side · +12.70mm (+1/2\") overall"
+        },
+        {
+          "key": "Min Inside Corner (1/4\" Bit)",
+          "value": "R3.18mm routed cavity corner -> R7.94mm (5/16\") template cutout corner"
+        },
+        {
+          "key": "Sheet & Delivery",
+          "value": "8mm/10mm Virgin Cell-Cast PMMA (±0.15mm kerf-compensated) · Worldwide DDP"
+        }
+      ]
+    },
+    {
+      "slug": "bowtie-butterfly-inlay-acrylic-template",
+      "title": "Bowtie & Butterfly Inlay 8mm Cast Acrylic Template + Matched Positive Plug",
+      "url": "https://acrylicjig.com/custom/bowtie-butterfly-inlay-acrylic-template.html",
+      "specs": [
+        {
+          "key": "Matched Pair System",
+          "value": "Female Mortise Template + Optional Matched Positive Plug (+$19)"
+        },
+        {
+          "key": "Recommended Bushing Setups",
+          "value": "3/8\" Inlay Bushing + 1/8\" Spiral (+3.18mm) or 5/8\" Porter-Cable + 1/4\" Bit (+4.76mm)"
+        },
+        {
+          "key": "Sheet Material & Thickness",
+          "value": "8mm standard or 10mm heavy Virgin Cell-Cast PMMA (vs thin 5mm/0.20\" extruded stock jigs)"
+        },
+        {
+          "key": "Alignment Sightlines",
+          "value": "Underside laser-etched crosshairs & mm ruler (included free $0, zero parallax)"
+        },
+        {
+          "key": "Cut Tolerance & Shipping",
+          "value": "±0.15mm laser kerf-compensated · Flat kraft-masked DDP delivery"
+        }
+      ]
+    },
+    {
+      "slug": "guitar-pickup-cavity-router-template",
+      "title": "Guitar Pickup Cavity Acrylic Router Templates (Single / Humbucker)",
+      "url": "https://acrylicjig.com/custom/guitar-pickup-cavity-router-template.html",
+      "specs": [
+        {
+          "key": "Application",
+          "value": "Guitar Pickup / Cavity Pocket"
+        },
+        {
+          "key": "Recommended",
+          "value": "Matched 3-Piece 8mm Set ($109)"
+        },
+        {
+          "key": "Sightlines",
+          "value": "Underside laser centerlines"
+        },
+        {
+          "key": "Shipping",
+          "value": "Tracked DDP"
+        }
+      ]
+    },
+    {
+      "slug": "guitar-neck-pocket-10mm-luthier-jig",
+      "title": "Heavy 10mm Guitar Neck Pocket & Luthier Router Jig (Up to 450×300mm)",
+      "url": "https://acrylicjig.com/custom/guitar-neck-pocket-10mm-luthier-jig.html",
+      "specs": [
+        {
+          "key": "Tier",
+          "value": "Heavy 10mm Luthier Set ($159)"
+        },
+        {
+          "key": "Max Footprint",
+          "value": "450×300mm"
+        },
+        {
+          "key": "Tolerance",
+          "value": "±0.15mm"
+        },
+        {
+          "key": "QC",
+          "value": "Caliper-verified"
+        }
+      ]
+    },
+    {
+      "slug": "flush-trim-bearing-circle-oval-jig",
+      "title": "Flush-Trim Bearing Circle & Oval Acrylic Router Jig (Zero Offset)",
+      "url": "https://acrylicjig.com/custom/flush-trim-bearing-circle-oval-jig.html",
+      "specs": [
+        {
+          "key": "Guide",
+          "value": "Flush-Trim Bearing (0 Offset)"
+        },
+        {
+          "key": "Geometry",
+          "value": "Circular / Oval Cutout"
+        },
+        {
+          "key": "Thickness",
+          "value": "8mm Cast PMMA"
+        },
+        {
+          "key": "Shipping",
+          "value": "DDP included"
+        }
+      ]
+    },
+    {
+      "slug": "1-2-inch-guide-bushing-offset-templates",
+      "title": "1/2\" (12.70mm) Guide Bushing Offset Acrylic Router Templates",
+      "url": "https://acrylicjig.com/custom/1-2-inch-guide-bushing-offset-templates.html",
+      "specs": [
+        {
+          "key": "Bushing",
+          "value": "1/2\" (12.70mm)"
+        },
+        {
+          "key": "With 1/4\" Bit",
+          "value": "+3.18mm (+0.125\")"
+        },
+        {
+          "key": "With 1/8\" Bit",
+          "value": "+4.76mm (+0.1875\")"
+        },
+        {
+          "key": "Sheet",
+          "value": "8mm Cast PMMA"
+        }
+      ]
+    },
+    {
+      "slug": "custom-svg-dxf-laser-cut-router-jigs",
+      "title": "Custom SVG / DXF Laser-Cut 8mm Acrylic Router Jigs",
+      "url": "https://acrylicjig.com/custom/custom-svg-dxf-laser-cut-router-jigs.html",
+      "specs": [
+        {
+          "key": "Files",
+          "value": "SVG (Live) / 1:1 DXF by email"
+        },
+        {
+          "key": "Thickness",
+          "value": "8mm or 10mm Cast PMMA"
+        },
+        {
+          "key": "Tolerance",
+          "value": "±0.15mm"
+        },
+        {
+          "key": "Email",
+          "value": "hello@acrylicjig.com"
+        }
+      ]
+    },
+    {
+      "slug": "3-8-inlay-bushing-positive-plug-set",
+      "title": "3/8\" Inlay Guide Bushing Template & Positive Plug Set",
+      "url": "https://acrylicjig.com/custom/3-8-inlay-bushing-positive-plug-set.html",
+      "specs": [
+        {
+          "key": "Bushing",
+          "value": "3/8\" (9.53mm) Inlay"
+        },
+        {
+          "key": "Cutter Bit",
+          "value": "1/8\" (3.18mm)"
+        },
+        {
+          "key": "Bundle",
+          "value": "Template + Positive Plug"
+        },
+        {
+          "key": "Delivery",
+          "value": "Worldwide DDP"
+        }
+      ]
+    },
+    {
+      "slug": "cabinet-hardware-centerline-router-jig",
+      "title": "Cabinet Hardware & Centerline Acrylic Router Jig with Scale",
+      "url": "https://acrylicjig.com/custom/cabinet-hardware-centerline-router-jig.html",
+      "specs": [
+        {
+          "key": "Add-on",
+          "value": "Etched Crosshairs & Scale (Included $0)"
+        },
+        {
+          "key": "Material",
+          "value": "8mm Cell-Cast PMMA"
+        },
+        {
+          "key": "Sightlines",
+          "value": "Underside anti-parallax"
+        },
+        {
+          "key": "B2B",
+          "value": "20+ Bulk Quote available"
+        }
+      ]
+    },
+    {
+      "slug": "charcuterie-board-handle-acrylic-router-template",
+      "title": "Charcuterie & Serving Board Handle 8mm Cast Acrylic Router Template",
+      "url": "https://acrylicjig.com/custom/charcuterie-board-handle-acrylic-router-template.html",
+      "specs": [
+        {
+          "key": "Material & Thickness",
+          "value": "8mm (5/16\") Virgin Cell-Cast PMMA (Optical Grade, zero recycled/extruded melt)"
+        },
+        {
+          "key": "Recommended Router Bit",
+          "value": "Flush-trim bearing bit (zero offset, 1:1 edge copy) — works with 1/4\" or 1/2\" palm/plunge routers"
+        },
+        {
+          "key": "Pricing Tiers (DDP Included)",
+          "value": "Single Custom 8mm Handle Template $69 · Matched 3-Piece Handle Pack $109 · Heavy 10mm Pack $159"
+        },
+        {
+          "key": "Included Free Upgrade",
+          "value": "Underside laser-etched anti-parallax centerlines & millimeter alignment ruler ($0)"
+        },
+        {
+          "key": "Custom Shapes Supported",
+          "value": "Upload your own handle SVG/DXF or enter exact handle length, neck width & corner radius"
+        },
+        {
+          "key": "Craft & Worldwide Delivery",
+          "value": "10–15 business days precision laser cutting + 7–10 days flat-pack tracked DDP"
+        }
+      ]
+    },
+    {
+      "slug": "valet-tray-catchall-dish-router-template",
+      "title": "EDC Valet Tray, Catchall Dish & Coaster Pocket 8mm Acrylic Router Template",
+      "url": "https://acrylicjig.com/custom/valet-tray-catchall-dish-router-template.html",
+      "specs": [
+        {
+          "key": "Material & Thickness",
+          "value": "8mm Virgin Cell-Cast PMMA (Optional 10mm heavy-duty production set $159)"
+        },
+        {
+          "key": "Typical Bit Setup",
+          "value": "Top-bearing bowl-and-tray bit (1/2\" or 3/4\" dia, 0mm offset) OR 5/8\" guide bushing + core-box bit"
+        },
+        {
+          "key": "Corner Radius Rule",
+          "value": "Pocket corner radius must be ≥ router bit radius (automatically verified in studio)"
+        },
+        {
+          "key": "Included Free Upgrade",
+          "value": "Underside laser-etched crosshairs & mm ruler for dead-center blank layout ($0)"
+        },
+        {
+          "key": "Custom Compartments",
+          "value": "Upload any SVG/DXF multi-pocket tray layout (phone + watch + coin dish) or custom rectangle dimensions"
+        },
+        {
+          "key": "Lead Time & Duties",
+          "value": "10–15 business days precision laser craft + 7–10 days flat-pack DDP delivery"
+        }
+      ]
+    },
+    {
+      "slug": "cutting-board-juice-groove-acrylic-router-jig",
+      "title": "Cutting Board Juice Groove & Recessed Finger-Pull Acrylic Router Jig",
+      "url": "https://acrylicjig.com/custom/cutting-board-juice-groove-acrylic-router-jig.html",
+      "specs": [
+        {
+          "key": "Material & Rigidity",
+          "value": "8mm Cell-Cast PMMA ($69 single / $109 3-pack) · Heavy 10mm up to 450×300mm ($159)"
+        },
+        {
+          "key": "Typical Juice-Groove Bit",
+          "value": "3/8\" (9.53mm) or 1/2\" (12.70mm) core-box round-nose bit + 5/8\" or 3/4\" guide bushing"
+        },
+        {
+          "key": "Finger-Pull Bit Setup",
+          "value": "Top-bearing bowl/core-box bit (0mm offset) or bushing-guided slot template"
+        },
+        {
+          "key": "Alignment Aid",
+          "value": "Free underside anti-parallax centerlines & mm edge scale ($0)"
+        },
+        {
+          "key": "Corner Radius Protection",
+          "value": "Studio physics check blocks corner radii smaller than your bushing/bit radius"
+        },
+        {
+          "key": "Craft & Worldwide Delivery",
+          "value": "10–15 business days precision laser craft + 7–10 days flat-pack tracked DDP"
+        }
+      ]
+    },
+    {
+      "slug": "custom-wood-sign-monogram-inlay-router-template",
+      "title": "Custom Wood Sign, House Number & Monogram Inlay Router Template",
+      "url": "https://acrylicjig.com/custom/custom-wood-sign-monogram-inlay-router-template.html",
+      "specs": [
+        {
+          "key": "Pricing Tiers (DDP Included)",
+          "value": "Single 8mm Custom SVG Template $69 · Matched 3-Piece Set $109 · Heavy 10mm $159"
+        },
+        {
+          "key": "Inlay Pair Add-On",
+          "value": "Matched Positive Plug Template (+$19) cut with exact bushing/bit offset math"
+        },
+        {
+          "key": "Recommended Inlay Kit",
+          "value": "3/8\" brass inlay bushing kit + 1/8\" (3.175mm) down-cut spiral bit"
+        },
+        {
+          "key": "Accepted Artwork",
+          "value": "Clean closed-path SVG or 1:1 DXF (family names, numbers, original emblems you own rights to)"
+        },
+        {
+          "key": "Included Free Upgrade",
+          "value": "Underside laser-etched anti-parallax centerlines & mm scale ($0)"
+        },
+        {
+          "key": "Workshop Verification",
+          "value": "24-hour 1:1 tool-clearance check before payment capture ($0 void fee)"
+        }
+      ]
+    },
+    {
+      "slug": "8mm-cast-vs-6mm-extruded-acrylic-router-templates",
+      "title": "8mm Cell-Cast vs 6mm Extruded Acrylic Router Templates",
+      "url": "https://acrylicjig.com/custom/8mm-cast-vs-6mm-extruded-acrylic-router-templates.html",
+      "specs": [
+        {
+          "key": "Polymer Grade",
+          "value": "8mm / 10mm Virgin Cell-Cast PMMA vs 5–6mm Low-Melt Extruded Sheet"
+        },
+        {
+          "key": "Real Caliper Gauge",
+          "value": "Verified 8.00mm or 10.00mm full gauge (vs nominal 6mm extruded at 5.4–5.8mm)"
+        },
+        {
+          "key": "22,000 RPM Bearing Heat",
+          "value": "Stays hard with zero smearing (vs extruded softening & seizing bearing races)"
+        },
+        {
+          "key": "Bearing Registration Depth",
+          "value": "8–10mm vertical edge (+35% to +100% deeper than 5–6mm stock templates)"
+        },
+        {
+          "key": "Alignment Sightlines",
+          "value": "Underside laser-etched crosshairs & mm ruler ($0) vs top-printed parallax lines"
+        },
+        {
+          "key": "Custom Pricing (DDP)",
+          "value": "Single 8mm $69 · 3-Piece 8mm Pack $109 · Heavy 10mm $159 · Positive Plug +$19"
+        }
+      ]
+    },
+    {
+      "slug": "porter-cable-vs-festool-makita-guide-bushing-chart",
+      "title": "Porter-Cable 5/8\" vs Festool 17mm vs Makita Guide Bushing Chart",
+      "url": "https://acrylicjig.com/custom/porter-cable-vs-festool-makita-guide-bushing-chart.html",
+      "specs": [
+        {
+          "key": "Porter-Cable 5/8\" (15.88mm)",
+          "value": "+4.76mm/side with 1/4\" bit · +3.18mm/side with 3/8\" bit · bore ~13.5mm"
+        },
+        {
+          "key": "Makita Metric 16.0mm Ring",
+          "value": "+4.83mm/side with 1/4\" (6.35mm) bit · +4.00mm/side with 8mm bit"
+        },
+        {
+          "key": "Festool 17.0mm Copying Ring",
+          "value": "+5.33mm/side with 1/4\" (6.35mm) bit · +4.50mm/side with 8mm bit"
+        },
+        {
+          "key": "Large 24mm / 30mm Rings",
+          "value": "+8.00mm/side (24mm+8mm) · +11.00mm/side (30mm+8mm) for heavy joinery"
+        },
+        {
+          "key": "Recommended Plate Gauge",
+          "value": "8mm ($69 / $109 3-pack) or Heavy 10mm ($159) to clear 6–7mm ring skirts"
+        },
+        {
+          "key": "Compatibility Notice",
+          "value": "Independent custom workshop; descriptive fitment for standard imperial & metric collars"
+        }
+      ]
+    },
+    {
+      "slug": "acrylic-router-templates-vs-mdf-shop-jigs",
+      "title": "8mm Cast Acrylic vs DIY MDF Router Templates: Accuracy & Wear",
+      "url": "https://acrylicjig.com/custom/acrylic-router-templates-vs-mdf-shop-jigs.html",
+      "specs": [
+        {
+          "key": "Edge Wear (50+ Passes)",
+          "value": "8mm Cast PMMA holds ±0.15mm vs MDF fuzzing & denting +0.4–1.0mm"
+        },
+        {
+          "key": "Grain & Crack Visibility",
+          "value": ">92% optical clarity + free underside crosshairs ($0) vs 100% opaque MDF"
+        },
+        {
+          "key": "Humidity & Warping",
+          "value": "Zero moisture swell vs MDF edge swelling in humid garages/shops"
+        },
+        {
+          "key": "Double-Sided Tape Grip",
+          "value": "Smooth non-porous acrylic holds tape cleanly vs fibrous MDF dust release"
+        },
+        {
+          "key": "Best Workshop Fit",
+          "value": "Repeatable inlays, guitars, boards & trays vs disposable one-off prototypes"
+        },
+        {
+          "key": "Pricing & Bundles (DDP)",
+          "value": "Single 8mm $69 · Matched 3-Piece 8mm Pack $109 · Heavy 10mm $159"
+        }
+      ]
+    }
+  ]
+}
